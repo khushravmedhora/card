@@ -3,25 +3,25 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#08080A" />
+  <meta name="theme-color" content="#08080B" />
   <meta
     name="description"
-    content="I'm Khushrav Medhora, an Aerospace Engineering student at UWE Bristol exploring greener aviation. Digital Business Card & Engineering Portfolio."
+    content="Khushrav Medhora — Final-year Engineering student at UWE Bristol exploring greener, sustainable engineering & smarter farming technologies (CEA)."
   />
 
   <!-- Social / Link Preview -->
-  <meta property="og:title" content="Khushrav Medhora — Aerospace Engineering Portfolio" />
-  <meta property="og:description" content="Final-year Aerospace Engineering student at UWE Bristol · Exploring Greener Aviation" />
+  <meta property="og:title" content="Khushrav Medhora — Engineering Portfolio & Digital Card" />
+  <meta property="og:description" content="Final-year Engineering student at UWE Bristol · Sustainable Engineering & Smarter Farming Technologies (CEA)" />
   <meta property="og:type" content="profile" />
   <meta property="og:image" content="https://khushravmedhora.github.io/card/assets/profile.jpg" />
 
-  <title>Khushrav Medhora's Portfolio — Aerospace Engineering</title>
+  <title>Khushrav Medhora's Portfolio — Sustainable Engineering &amp; CEA</title>
 
   <!-- Inline KM Monogram Favicon -->
   <link
     rel="icon"
     type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2308080A'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%23FF5500' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='system-ui,sans-serif' font-weight='800' font-size='26' letter-spacing='-1'%3EKM%3C/text%3E%3C/svg%3E"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2308080B'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%23FF5500' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='system-ui,sans-serif' font-weight='800' font-size='26' letter-spacing='-1'%3EKM%3C/text%3E%3C/svg%3E"
   />
 
   <!-- Typography -->
@@ -35,15 +35,14 @@
   <style>
     :root {
       --bg: #08080B;
-      --bg-elevated: #0F0F14;
-      --surface: #14141B;
+      --surface: #13131A;
       --surface-2: #1B1B24;
-      --surface-hover: #242430;
+      --surface-hover: #242431;
       --border: #272734;
       --border-strong: #3C3C4E;
       --text: #FAFAFC;
       --text-soft: #D6D6E2;
-      --text-muted: #A9A9BA;
+      --text-muted: #ACACC0;
       --accent: #FF5500;
       --accent-bright: #FF7129;
       --accent-glow: rgba(255, 85, 0, 0.28);
@@ -75,18 +74,18 @@
         radial-gradient(700px circle at 18% 8%, rgba(255, 85, 0, 0.08), transparent 55%),
         radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px);
       background-size: 100% 100%, 100% 100%, 28px 28px;
-      overflow-x: hidden;
+      overflow-x: clip;
       padding-bottom: max(56px, env(safe-area-inset-bottom));
     }
 
     /* =========================================================================
-     * TOP NAVBAR (Clean 3-zone editorial header inspired by Davis Ryan)
+     * TOP EDITORIAL NAVBAR (3-zone header)
      * ========================================================================= */
     .navbar {
       position: sticky;
       top: 0;
       z-index: 40;
-      background: rgba(8, 8, 11, 0.84);
+      background: rgba(8, 8, 11, 0.85);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       border-bottom: 1px solid rgba(255, 255, 255, 0.06);
@@ -208,7 +207,7 @@
     }
 
     /* =========================================================================
-     * EDITORIAL SPLIT HERO (Davis Ryan Aerospace + Visme Curved Portrait)
+     * SPLIT-SCREEN HERO + MOBILE CURVED ARCH COVER
      * ========================================================================= */
     .container {
       max-width: 1200px;
@@ -222,7 +221,7 @@
       overflow-x: clip;
     }
 
-    /* Mobile Curved Cover Arch (Visme-inspired top sweep visible on mobile) */
+    /* Mobile Curved Cover Arch */
     .mobile-arch {
       position: relative;
       margin: 0 -20px;
@@ -257,9 +256,9 @@
       justify-content: center;
       margin-top: -86px;
       z-index: 3;
+      min-width: 0;
     }
 
-    /* On mobile: Visme-style centered circular portrait with orange accent ring */
     .portrait-frame {
       width: 152px;
       height: 152px;
@@ -313,7 +312,7 @@
       color: var(--accent);
     }
 
-    /* Right Editorial Column with Floating Aerospace CAD Wireframes */
+    /* Right Editorial Column with Floating CEA / Embedded CAD Wireframes */
     .hero-copy-col {
       position: relative;
       text-align: center;
@@ -321,7 +320,6 @@
       min-width: 0;
     }
 
-    /* Giant subtle PORTFOLIO watermark (Visme inspiration) */
     .hero-watermark {
       position: absolute;
       left: 50%;
@@ -340,7 +338,6 @@
       overflow: hidden;
     }
 
-    /* Floating CAD Technical Line-Art Illustrations (Davis Ryan inspiration!) */
     .cad-float {
       position: absolute;
       pointer-events: none;
@@ -351,22 +348,22 @@
 
     .cad-float--top-right {
       top: -36px;
-      right: -10px;
-      width: 158px;
+      right: -12px;
+      width: 162px;
       opacity: 0.92;
     }
 
     .cad-float--bottom-left {
-      bottom: 42px;
+      bottom: 44px;
       left: -30px;
-      width: 162px;
-      opacity: 0.88;
+      width: 166px;
+      opacity: 0.9;
     }
 
     .cad-float--bottom-right {
-      bottom: 34px;
-      right: -16px;
-      width: 150px;
+      bottom: 38px;
+      right: -18px;
+      width: 158px;
       opacity: 0.92;
     }
 
@@ -374,7 +371,19 @@
       position: relative;
       z-index: 2;
       max-width: 520px;
+      width: 100%;
       margin: 0 auto;
+    }
+
+    .hero-role-tag {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent-bright);
+      margin-bottom: 12px;
     }
 
     .hero-headline {
@@ -388,17 +397,6 @@
 
     .hero-headline span {
       color: var(--accent-bright);
-    }
-
-    .hero-role-tag {
-      display: inline-block;
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      font-weight: 600;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      color: var(--accent-bright);
-      margin-bottom: 14px;
     }
 
     .hero-divider {
@@ -421,10 +419,10 @@
       line-height: 1.55;
       color: var(--text-muted);
       margin: 0 auto 24px;
-      max-width: 450px;
+      max-width: 460px;
     }
 
-    /* Stacked Notched Pill CTA Buttons (Direct homage to Davis Ryan's asymmetric buttons!) */
+    /* Stacked Notched Pill CTA Buttons */
     .notched-stack {
       display: flex;
       flex-direction: column;
@@ -484,16 +482,12 @@
       transform: translateY(-1px);
     }
 
-    /* Direct Phone + Social Strip (Visme-inspired clean contact row) */
     .hero-contact-strip {
       display: flex;
       align-items: center;
       justify-content: center;
       gap: 10px;
       flex-wrap: wrap;
-      font-family: var(--font-mono);
-      font-size: 12.5px;
-      color: var(--text-soft);
     }
 
     .contact-chip {
@@ -526,7 +520,7 @@
     }
 
     /* =========================================================================
-     * PORTFOLIO SECTIONS BELOW THE FOLD
+     * SECTIONS
      * ========================================================================= */
     .section {
       padding: 36px 0;
@@ -556,7 +550,7 @@
       background: linear-gradient(90deg, var(--border-strong), transparent);
     }
 
-    /* Telemetry Specs Bar */
+    /* Specs Bar */
     .specs-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -586,88 +580,118 @@
       color: var(--text);
     }
 
-    /* Projects Grid */
-    .projects-grid {
+    /* =========================================================================
+     * FLAGSHIP FINAL-YEAR CAPSTONE: CEA MICRO-APPLIANCE
+     * ========================================================================= */
+    .capstone-card {
+      background: linear-gradient(180deg, #14141D 0%, #101017 100%);
+      border: 1px solid var(--border-strong);
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55);
+    }
+
+    .capstone-hero {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 18px;
-    }
-
-    .project-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      text-decoration: none;
-      color: inherit;
-      transition: border-color 0.2s ease, transform 0.18s ease, box-shadow 0.2s ease;
-    }
-
-    .project-card:hover {
-      border-color: rgba(255, 85, 0, 0.65);
-      transform: translateY(-3px);
-      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.52);
-    }
-
-    .project-media {
-      position: relative;
-      height: 188px;
-      background:
-        radial-gradient(240px circle at 85% 15%, rgba(255, 85, 0, 0.15), transparent 70%),
-        linear-gradient(145deg, #171722 0%, #0D0D13 100%);
       border-bottom: 1px solid var(--border);
-      overflow: hidden;
     }
 
-    .project-media img,
-    .project-media svg {
+    .capstone-diagram {
+      position: relative;
+      min-height: 250px;
+      background:
+        radial-gradient(320px circle at 50% 45%, rgba(255, 85, 0, 0.14), transparent 72%),
+        linear-gradient(145deg, #171722 0%, #0C0C11 100%);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+
+    .capstone-diagram svg {
       width: 100%;
-      height: 100%;
+      max-width: 480px;
+      height: auto;
       display: block;
-      object-fit: cover;
     }
 
-    .project-badge {
+    .diagram-tag {
       position: absolute;
-      top: 12px;
-      left: 12px;
-      padding: 5px 10px;
+      top: 14px;
+      left: 14px;
+      padding: 5px 11px;
       border-radius: 999px;
-      background: rgba(8, 8, 11, 0.85);
-      border: 1px solid rgba(255, 85, 0, 0.42);
+      background: rgba(8, 8, 11, 0.86);
+      border: 1px solid rgba(255, 85, 0, 0.45);
       font-family: var(--font-mono);
       font-size: 10px;
       font-weight: 600;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--accent-bright);
     }
 
-    .project-body {
-      padding: 20px;
+    .capstone-intro {
+      padding: 24px 22px;
       display: flex;
       flex-direction: column;
-      flex: 1;
+      justify-content: center;
     }
 
-    .project-title {
-      font-size: 18px;
-      font-weight: 700;
-      letter-spacing: -0.015em;
+    .capstone-kicker {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent-bright);
       margin-bottom: 8px;
     }
 
-    .project-desc {
-      font-size: 14px;
-      line-height: 1.58;
-      color: var(--text-muted);
-      margin-bottom: 16px;
-      flex: 1;
+    .capstone-title {
+      font-size: clamp(22px, 4.5vw, 30px);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.18;
+      margin-bottom: 12px;
     }
 
-    .project-tags {
+    .capstone-summary {
+      font-size: 14.5px;
+      line-height: 1.62;
+      color: var(--text-soft);
+      margin-bottom: 16px;
+    }
+
+    .rq-box {
+      background: rgba(255, 85, 0, 0.08);
+      border: 1px solid rgba(255, 85, 0, 0.28);
+      border-left: 3px solid var(--accent);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+    }
+
+    .rq-label {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent-bright);
+      margin-bottom: 5px;
+    }
+
+    .rq-text {
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--text);
+      font-style: italic;
+    }
+
+    .tag-row {
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
@@ -679,11 +703,130 @@
       color: var(--text-soft);
       background: var(--surface-2);
       border: 1px solid var(--border);
-      padding: 4px 10px;
+      padding: 5px 10px;
       border-radius: 8px;
     }
 
-    /* Education & Focus Split */
+    .tech-tag--accent {
+      border-color: rgba(255, 85, 0, 0.35);
+      color: #FFD0B8;
+      background: rgba(255, 85, 0, 0.10);
+    }
+
+    /* 4 Engineering Pillars inside Capstone */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1px;
+      background: var(--border);
+    }
+
+    .pillar {
+      background: var(--surface);
+      padding: 20px 22px;
+    }
+
+    .pillar-num {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      color: var(--accent-bright);
+      margin-bottom: 6px;
+    }
+
+    .pillar h4 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .pillar p {
+      font-size: 13.5px;
+      line-height: 1.56;
+      color: var(--text-muted);
+    }
+
+    /* Candidate Crop Strip */
+    .capstone-footer {
+      padding: 16px 22px;
+      background: #0F0F15;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .crop-label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    /* Additional Projects / Build Log Grid */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-top: 20px;
+    }
+
+    .mini-project {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: border-color 0.2s ease, transform 0.16s ease;
+    }
+
+    .mini-project:hover {
+      border-color: rgba(255, 85, 0, 0.55);
+      transform: translateY(-2px);
+    }
+
+    .mini-project-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .mini-badge {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent-bright);
+      background: var(--accent-soft);
+      border: 1px solid rgba(255, 85, 0, 0.3);
+      padding: 4px 9px;
+      border-radius: 999px;
+    }
+
+    .mini-project h3 {
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+
+    .mini-project p {
+      font-size: 13.5px;
+      line-height: 1.56;
+      color: var(--text-muted);
+      flex: 1;
+    }
+
+    /* Education & Skills Split */
     .two-col {
       display: grid;
       grid-template-columns: 1fr;
@@ -728,10 +871,11 @@
       font-family: var(--font-mono);
       font-size: 12px;
       color: var(--text-muted);
-      line-height: 1.6;
+      line-height: 1.65;
+      margin-bottom: 14px;
     }
 
-    /* Contact Footer Band */
+    /* Contact Band */
     .contact-band {
       background: linear-gradient(135deg, rgba(255, 85, 0, 0.12) 0%, var(--surface) 55%);
       border: 1px solid rgba(255, 85, 0, 0.30);
@@ -767,7 +911,7 @@
     .contact-band-actions .btn-notched {
       width: auto;
       padding: 0 22px;
-      flex: 1 1 160px;
+      flex: 1 1 150px;
     }
 
     .site-footer {
@@ -907,7 +1051,7 @@
     }
 
     /* =========================================================================
-     * DESKTOP SPLIT-SCREEN LAYOUT (Directly honoring Davis Ryan's Portfolio!)
+     * DESKTOP EDITORIAL SPLIT LAYOUT
      * ========================================================================= */
     @media (min-width: 860px) {
       .nav-links,
@@ -934,7 +1078,6 @@
         justify-content: flex-start;
       }
 
-      /* Large rounded-rectangle portrait card on desktop (Davis Ryan style!) */
       .portrait-frame {
         width: 100%;
         max-width: 440px;
@@ -972,12 +1115,30 @@
         grid-template-columns: repeat(4, 1fr);
       }
 
+      .capstone-hero {
+        grid-template-columns: 0.95fr 1.05fr;
+      }
+
+      .capstone-diagram {
+        border-bottom: none;
+        border-right: 1px solid var(--border);
+        min-height: 360px;
+      }
+
+      .capstone-intro {
+        padding: 34px 36px;
+      }
+
+      .pillars-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
       .projects-grid {
         grid-template-columns: repeat(3, 1fr);
       }
 
       .two-col {
-        grid-template-columns: 1.1fr 0.9fr;
+        grid-template-columns: 1.08fr 0.92fr;
       }
 
       .contact-band {
@@ -1005,7 +1166,7 @@
         <a class="brand-mark" href="#top" aria-label="Khushrav Medhora Home">K<em>M</em></a>
         <nav class="nav-links" aria-label="Main Navigation">
           <a href="#top" class="active">Home</a>
-          <a href="#projects">Projects</a>
+          <a href="#cea-project">CEA Project</a>
           <a href="#education">Education</a>
           <a href="#contact">Contact</a>
         </nav>
@@ -1062,7 +1223,7 @@
   </header>
 
   <main class="container" id="top">
-    <!-- Mobile Curved Arch Header (Visme-inspired cover on phones) -->
+    <!-- Mobile Curved Arch Header -->
     <div class="mobile-arch" aria-hidden="true">
       <svg style="position:absolute;inset:0;width:100%;height:100%;" viewBox="0 0 420 132" preserveAspectRatio="xMidYMid slice" fill="none">
         <path d="M -10 38 C 90 12, 190 70, 310 46 C 365 34, 400 26, 430 32" stroke="rgba(255,85,0,0.34)" stroke-width="1.3"/>
@@ -1075,9 +1236,9 @@
     </div>
 
     <!-- =====================================================================
-         SPLIT-SCREEN AEROSPACE HERO
+         SPLIT-SCREEN ENGINEERING HERO
          ===================================================================== -->
-    <section class="hero" aria-label="Khushrav Medhora Aerospace Engineering Hero">
+    <section class="hero" aria-label="Khushrav Medhora Engineering Hero">
       <div class="hero-grid">
         <!-- Left Column: Bold Portrait -->
         <div class="hero-portrait-col">
@@ -1089,83 +1250,82 @@
           </div>
         </div>
 
-        <!-- Right Column: Headline, Bio, Floating CAD Wireframes & Notched Buttons -->
+        <!-- Right Column: Headline, Bio, Floating CEA CAD Wireframes & Notched Buttons -->
         <div class="hero-copy-col">
           <div class="hero-watermark" aria-hidden="true">PORTFOLIO</div>
 
-          <!-- Floating CAD Illustration 1: Rotorcraft / Sustainable VTOL Wireframe (Top Right) -->
-          <svg class="cad-float cad-float--top-right" viewBox="0 0 200 130" fill="none" aria-hidden="true">
+          <!-- Floating CAD 1 (Top Right): Isometric Sealed CEA Grow Chamber Wireframe -->
+          <svg class="cad-float cad-float--top-right" viewBox="0 0 190 140" fill="none" aria-hidden="true">
+            <g stroke="rgba(250,250,252,0.46)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+              <!-- Acrylic / 3D-printed isometric cube -->
+              <polygon points="95,18 158,44 95,70 32,44" fill="rgba(255,85,0,0.06)"/>
+              <polygon points="32,44 95,70 95,124 32,98"/>
+              <polygon points="158,44 95,70 95,124 158,98"/>
+              <!-- Overhead LED grow bar -->
+              <line x1="68" y1="44" x2="122" y2="44" stroke="#FF5500" stroke-width="2.2"/>
+              <line x1="78" y1="48" x2="72" y2="74" stroke="#FF5500" stroke-opacity="0.45" stroke-dasharray="3 3"/>
+              <line x1="112" y1="48" x2="118" y2="74" stroke="#FF5500" stroke-opacity="0.45" stroke-dasharray="3 3"/>
+              <!-- Plant sprout inside chamber -->
+              <path d="M 95 106 L 95 82" stroke="#FAFAFC" stroke-opacity="0.8"/>
+              <path d="M 95 88 C 82 86, 78 76, 86 72 C 92 70, 95 78, 95 88 Z" stroke="#FF5500" fill="rgba(255,85,0,0.16)"/>
+              <path d="M 95 84 C 108 82, 112 72, 104 68 C 98 66, 95 74, 95 84 Z" stroke="#FF5500" fill="rgba(255,85,0,0.16)"/>
+              <!-- 3D-printed corner nodes -->
+              <circle cx="95" cy="18" r="2.4" fill="#FF5500"/>
+              <circle cx="32" cy="44" r="2.4" fill="#FF5500"/>
+              <circle cx="158" cy="44" r="2.4" fill="#FF5500"/>
+            </g>
+          </svg>
+
+          <!-- Floating CAD 2 (Bottom Left): ESP32 Microcontroller & Sensor Loop Wireframe -->
+          <svg class="cad-float cad-float--bottom-left" viewBox="0 0 200 140" fill="none" aria-hidden="true">
             <g stroke="rgba(250,250,252,0.42)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
-              <!-- Upper coaxial rotor blades -->
-              <ellipse cx="104" cy="30" rx="68" ry="11" stroke="#FF5500" stroke-opacity="0.72" stroke-dasharray="5 3"/>
-              <line x1="38" y1="24" x2="170" y2="36" stroke="#FAFAFC" stroke-opacity="0.65"/>
-              <line x1="66" y1="42" x2="142" y2="18" stroke="#FAFAFC" stroke-opacity="0.5"/>
-              <!-- Mast & avionics fuselage -->
-              <line x1="104" y1="20" x2="104" y2="62" stroke="#FF5500"/>
-              <polygon points="84,62 124,62 132,82 76,82" fill="rgba(255,85,0,0.08)" stroke="#FAFAFC" stroke-opacity="0.7"/>
-              <rect x="92" y="67" width="24" height="10" rx="1" stroke="#FF5500" stroke-opacity="0.8"/>
-              <!-- Landing skids / struts -->
-              <line x1="82" y1="82" x2="48" y2="106"/>
-              <line x1="126" y1="82" x2="158" y2="108"/>
-              <line x1="94" y1="82" x2="84" y2="112"/>
-              <line x1="114" y1="82" x2="128" y2="114"/>
-              <circle cx="48" cy="106" r="2.5" fill="#FF5500"/>
-              <circle cx="158" cy="108" r="2.5" fill="#FF5500"/>
+              <!-- ESP32 module outline -->
+              <rect x="64" y="34" width="72" height="72" rx="6" fill="rgba(255,255,255,0.03)" stroke="#FAFAFC" stroke-opacity="0.72"/>
+              <rect x="78" y="48" width="44" height="32" rx="2" stroke="#FF5500" fill="rgba(255,85,0,0.09)"/>
+              <text x="100" y="68" text-anchor="middle" fill="#FAFAFC" fill-opacity="0.75" font-family="monospace" font-size="9" stroke="none">ESP32</text>
+              <!-- Pin headers left & right -->
+              <path d="M 54 46 L 64 46 M 54 58 L 64 58 M 54 70 L 64 70 M 54 82 L 64 82 M 54 94 L 64 94"/>
+              <path d="M 136 46 L 146 46 M 136 58 L 146 58 M 136 70 L 146 70 M 136 82 L 146 82 M 136 94 L 146 94"/>
+              <!-- Sensor bus traces -->
+              <path d="M 54 58 L 28 58 L 28 32" stroke="#FF5500" stroke-opacity="0.7"/>
+              <path d="M 146 70 L 172 70 L 172 104" stroke="#FF5500" stroke-opacity="0.7"/>
+              <circle cx="28" cy="30" r="3" fill="#FF5500"/>
+              <circle cx="172" cy="106" r="3" fill="#FF5500"/>
             </g>
           </svg>
 
-          <!-- Floating CAD Illustration 2: Wing-Box / Structural Test Rig Frame (Bottom Left) -->
-          <svg class="cad-float cad-float--bottom-left" viewBox="0 0 210 155" fill="none" aria-hidden="true">
-            <g stroke="rgba(250,250,252,0.38)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
-              <!-- Isometric structural rig -->
-              <polygon points="28,118 96,142 184,112 116,90" fill="rgba(255,255,255,0.02)"/>
-              <polygon points="28,74 96,98 184,68 116,46"/>
-              <line x1="28" y1="74" x2="28" y2="118"/>
-              <line x1="96" y1="98" x2="96" y2="142"/>
-              <line x1="184" y1="68" x2="184" y2="112"/>
-              <line x1="116" y1="46" x2="116" y2="90"/>
-              <!-- Cross-bracing in orange -->
-              <line x1="28" y1="74" x2="96" y2="142" stroke="#FF5500" stroke-opacity="0.7"/>
-              <line x1="96" y1="98" x2="184" y2="112" stroke="#FF5500" stroke-opacity="0.65"/>
-              <!-- Vertical test column -->
-              <rect x="44" y="18" width="16" height="68" stroke="#FAFAFC" stroke-opacity="0.55"/>
-              <path d="M 52 18 L 52 86" stroke="#FF5500" stroke-dasharray="3 3"/>
-              <circle cx="96" cy="98" r="2.8" fill="#FF5500"/>
-            </g>
-          </svg>
-
-          <!-- Floating CAD Illustration 3: Propulsion Nozzle / Turbofan Assembly (Bottom Right) -->
-          <svg class="cad-float cad-float--bottom-right" viewBox="0 0 185 165" fill="none" aria-hidden="true">
-            <g transform="rotate(24 92 82)" stroke="rgba(250,250,252,0.44)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
-              <!-- Feed lines & manifold -->
-              <rect x="78" y="16" width="28" height="22" rx="3" stroke="#FAFAFC" stroke-opacity="0.65"/>
-              <path d="M 62 28 L 78 28 M 106 28 L 124 28" stroke="#FF5500" stroke-opacity="0.8"/>
-              <!-- Combustion chamber -->
-              <path d="M 74 38 L 110 38 L 106 76 L 78 76 Z" fill="rgba(255,85,0,0.08)" stroke="#FAFAFC" stroke-opacity="0.72"/>
-              <!-- Throat & converging-diverging bell nozzle -->
-              <path d="M 78 76 C 82 88, 72 114, 52 146 L 132 146 C 112 114, 102 88, 106 76" stroke="#FAFAFC" stroke-opacity="0.8"/>
-              <!-- Cooling ribs -->
-              <line x1="74" y1="96" x2="110" y2="96" stroke="#FF5500" stroke-opacity="0.65"/>
-              <line x1="66" y1="116" x2="118" y2="116" stroke="#FF5500" stroke-opacity="0.55"/>
-              <line x1="58" y1="134" x2="126" y2="134" stroke="#FF5500" stroke-opacity="0.45"/>
-              <!-- Centerline thrust axis -->
-              <line x1="92" y1="8" x2="92" y2="158" stroke="#FF5500" stroke-opacity="0.5" stroke-dasharray="5 4"/>
+          <!-- Floating CAD 3 (Bottom Right): Dynamic vs Static Energy Curve Telemetry -->
+          <svg class="cad-float cad-float--bottom-right" viewBox="0 0 185 140" fill="none" aria-hidden="true">
+            <g stroke="rgba(250,250,252,0.4)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+              <!-- Axes -->
+              <line x1="22" y1="22" x2="22" y2="112" stroke="#FAFAFC" stroke-opacity="0.55"/>
+              <line x1="22" y1="112" x2="168" y2="112" stroke="#FAFAFC" stroke-opacity="0.55"/>
+              <!-- Wasteful static timer line -->
+              <path d="M 24 44 L 164 44" stroke="rgba(255,255,255,0.34)" stroke-dasharray="5 4"/>
+              <!-- Dynamic sensor-driven low-power curve -->
+              <path d="M 24 96 C 46 96, 54 64, 72 64 C 90 64, 96 98, 118 98 C 134 98, 142 74, 164 78" stroke="#FF5500" stroke-width="2"/>
+              <!-- Delta savings highlight -->
+              <line x1="118" y1="46" x2="118" y2="95" stroke="#FF5500" stroke-opacity="0.65" stroke-dasharray="2 3"/>
+              <circle cx="72" cy="64" r="3" fill="#FF5500"/>
+              <circle cx="118" cy="98" r="3" fill="#FF5500"/>
+              <text x="98" y="36" fill="#FAFAFC" fill-opacity="0.45" font-family="monospace" font-size="8" stroke="none">TIMER</text>
+              <text x="124" y="106" fill="#FF7129" font-family="monospace" font-size="8" stroke="none">-kWh</text>
             </g>
           </svg>
 
           <div class="hero-copy-inner">
-            <div class="hero-role-tag">UWE Bristol &middot; Aerospace Engineering</div>
+            <div class="hero-role-tag">UWE Bristol &middot; BSc Engineering (Final Year)</div>
             <h1 class="hero-headline">
               I'm Khushrav Medhora,<br />
-              an <span>Aerospace</span> Engineer.
+              a <span>Sustainable</span> Engineer.
             </h1>
             <div class="hero-divider" aria-hidden="true"></div>
 
             <p class="hero-bio">
-              I am a final-year Aerospace Engineering student at the University of the West of England (UWE Bristol), working towards greener, more sustainable aviation through forward-thinking engineering.
+              I am a final-year Engineering student at the University of the West of England (UWE Bristol) with a growing focus on greener, more sustainable engineering and smarter farming technologies.
             </p>
             <p class="hero-bio-secondary">
-              Tap below to save my NFC contact card, connect on LinkedIn, or scroll down to explore my aerospace focus &amp; projects.
+              Tap below to save my NFC contact card, or scroll down to explore my final-year autonomous Controlled Environment Agriculture (CEA) project.
             </p>
 
             <!-- Stacked Notched Pill CTA Buttons -->
@@ -1187,8 +1347,8 @@
               >
                 LinkedIn
               </a>
-              <a class="btn-notched btn-notched--dark" href="#projects">
-                Projects
+              <a class="btn-notched btn-notched--dark" href="#cea-project">
+                CEA Project
               </a>
             </div>
 
@@ -1227,67 +1387,212 @@
     </section>
 
     <!-- =====================================================================
-         QUICK TELEMETRY SPECS
+         ENGINEERING SPECS STRIP
          ===================================================================== -->
     <section class="section" style="padding-top: 8px;">
       <div class="specs-grid">
         <div class="spec-tile">
-          <div class="spec-key">Discipline</div>
-          <div class="spec-val">Aerospace Engineering</div>
+          <div class="spec-key">Degree</div>
+          <div class="spec-val">BSc Engineering (UWE)</div>
         </div>
         <div class="spec-tile">
-          <div class="spec-key">Institution</div>
-          <div class="spec-val">UWE Bristol (Final Year)</div>
+          <div class="spec-key">Final-Year Focus</div>
+          <div class="spec-val">Autonomous CEA Unit</div>
         </div>
         <div class="spec-tile">
           <div class="spec-key">Core Interest</div>
-          <div class="spec-val">Greener Aviation</div>
+          <div class="spec-val">Smarter Farming Tech</div>
         </div>
         <div class="spec-tile">
-          <div class="spec-key">Availability</div>
+          <div class="spec-key">Location</div>
           <div class="spec-val">Bristol &amp; Poole · UK</div>
         </div>
       </div>
     </section>
 
     <!-- =====================================================================
-         01 // SELECTED PROJECTS
+         01 // FINAL-YEAR CAPSTONE: AUTONOMOUS CEA MICRO-APPLIANCE
          ===================================================================== -->
-    <section class="section" id="projects">
+    <section class="section" id="cea-project">
       <div class="section-head">
-        <span class="section-label">01 // Engineering Projects</span>
+        <span class="section-label">01 // Final-Year Capstone Project</span>
         <span class="section-rule" aria-hidden="true"></span>
       </div>
-      <div class="projects-grid" id="projectsGrid"></div>
+
+      <article class="capstone-card">
+        <div class="capstone-hero">
+          <!-- Custom CEA Architecture Blueprint SVG (swap with prototype photo when ready!) -->
+          <div class="capstone-diagram" id="ceaDiagram">
+            <span class="diagram-tag">CEA // Closed-Loop System</span>
+            <svg viewBox="0 0 460 320" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Autonomous CEA Micro-Appliance System Schematic">
+              <!-- Subtle engineering grid -->
+              <g stroke="rgba(255,255,255,0.045)" stroke-width="1">
+                <line x1="0" y1="64" x2="460" y2="64"/><line x1="0" y1="128" x2="460" y2="128"/><line x1="0" y1="192" x2="460" y2="192"/><line x1="0" y1="256" x2="460" y2="256"/>
+                <line x1="92" y1="0" x2="92" y2="320"/><line x1="184" y1="0" x2="184" y2="320"/><line x1="276" y1="0" x2="276" y2="320"/><line x1="368" y1="0" x2="368" y2="320"/>
+              </g>
+
+              <!-- Sealed Perspex/Acrylic + 3D-Printed Grow Chamber -->
+              <rect x="34" y="48" width="212" height="222" rx="12" stroke="#FAFAFC" stroke-opacity="0.8" stroke-width="1.8" fill="rgba(255,255,255,0.025)"/>
+              <text x="46" y="66" fill="#ACACC0" font-family="monospace" font-size="9.5">SEALED PERSPEX CHAMBER</text>
+
+              <!-- Grow Light + Relay -->
+              <rect x="76" y="76" width="128" height="12" rx="4" stroke="#FF5500" stroke-width="1.6" fill="rgba(255,85,0,0.2)"/>
+              <path d="M 92 88 L 76 144 M 140 88 L 140 144 M 188 88 L 204 144" stroke="#FF5500" stroke-opacity="0.32" stroke-dasharray="4 4"/>
+
+              <!-- Exhaust / Ventilation Fan -->
+              <circle cx="222" cy="118" r="14" stroke="#FAFAFC" stroke-opacity="0.7" stroke-width="1.4"/>
+              <path d="M 222 108 L 222 128 M 212 118 L 232 118" stroke="#FF5500" stroke-width="1.4"/>
+              <text x="195" y="144" fill="#ACACC0" font-family="monospace" font-size="8.5">FAN</text>
+
+              <!-- Plant & Substrate Pot -->
+              <path d="M 102 204 L 178 204 L 168 252 L 112 252 Z" stroke="#FAFAFC" stroke-opacity="0.65" stroke-width="1.4" fill="rgba(255,255,255,0.04)"/>
+              <path d="M 140 204 L 140 158" stroke="#FAFAFC" stroke-width="1.8"/>
+              <path d="M 140 176 C 118 172, 110 154, 124 148 C 134 144, 140 160, 140 176 Z" stroke="#FF5500" stroke-width="1.6" fill="rgba(255,85,0,0.18)"/>
+              <path d="M 140 170 C 162 166, 170 148, 156 142 C 146 138, 140 154, 140 170 Z" stroke="#FF5500" stroke-width="1.6" fill="rgba(255,85,0,0.18)"/>
+
+              <!-- Deep Root Soil Moisture Probe -->
+              <line x1="158" y1="196" x2="158" y2="238" stroke="#FF5500" stroke-width="1.8"/>
+              <circle cx="158" cy="196" r="3" fill="#FF5500"/>
+              <text x="114" y="234" fill="#ACACC0" font-family="monospace" font-size="8.5">MOISTURE</text>
+
+              <!-- Ambient Sensor Node (Temp / RH / Lux) -->
+              <rect x="48" y="138" width="46" height="34" rx="5" stroke="#FF5500" stroke-opacity="0.85" fill="rgba(255,85,0,0.09)"/>
+              <text x="71" y="153" text-anchor="middle" fill="#FAFAFC" font-family="monospace" font-size="8">T / RH</text>
+              <text x="71" y="164" text-anchor="middle" fill="#FF7129" font-family="monospace" font-size="8">LUX</text>
+
+              <!-- Isolated Electronics Bay (Dry Side) -->
+              <rect x="284" y="48" width="144" height="222" rx="12" stroke="#FF5500" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="6 4" fill="rgba(255,85,0,0.04)"/>
+              <text x="296" y="66" fill="#FF7129" font-family="monospace" font-size="9">ISOLATED DRY BAY</text>
+
+              <!-- ESP32 Controller -->
+              <rect x="304" y="84" width="104" height="58" rx="8" stroke="#FAFAFC" stroke-width="1.6" fill="#14141D"/>
+              <text x="356" y="109" text-anchor="middle" fill="#FAFAFC" font-family="monospace" font-size="12" font-weight="700">ESP32</text>
+              <text x="356" y="126" text-anchor="middle" fill="#FF7129" font-family="monospace" font-size="8.5">SENSOR LOGIC</text>
+
+              <!-- LCD Readout -->
+              <rect x="304" y="158" width="104" height="36" rx="6" stroke="#FAFAFC" stroke-opacity="0.6" fill="#0B0B10"/>
+              <text x="356" y="175" text-anchor="middle" fill="#FF7129" font-family="monospace" font-size="8.5">LCD DISPLAY</text>
+              <text x="356" y="187" text-anchor="middle" fill="#ACACC0" font-family="monospace" font-size="7.5">22°C · 65% RH</text>
+
+              <!-- Drivers & AC Isolation -->
+              <rect x="304" y="210" width="104" height="44" rx="6" stroke="#FAFAFC" stroke-opacity="0.5" fill="#14141D"/>
+              <text x="356" y="229" text-anchor="middle" fill="#FAFAFC" font-family="monospace" font-size="8.5">RELAY / DRIVERS</text>
+              <text x="356" y="242" text-anchor="middle" fill="#ACACC0" font-family="monospace" font-size="7.5">AC / DC ISOLATED</text>
+
+              <!-- Signal & Actuation Lines -->
+              <path d="M 246 112 L 304 112" stroke="#FF5500" stroke-width="1.5"/>
+              <path d="M 246 230 L 304 230" stroke="#FAFAFC" stroke-opacity="0.65" stroke-width="1.3" stroke-dasharray="4 3"/>
+              <circle cx="246" cy="112" r="3" fill="#FF5500"/>
+              <circle cx="246" cy="230" r="3" fill="#FAFAFC"/>
+            </svg>
+          </div>
+
+          <!-- Project Overview & Research Question -->
+          <div class="capstone-intro">
+            <div class="capstone-kicker">Final-Year Engineering Project · UWE Bristol</div>
+            <h2 class="capstone-title">Autonomous Controlled Environment Agriculture (CEA) Micro-Appliance</h2>
+            <p class="capstone-summary">
+              Compact residential grow units typically waste power running fans, lights, and pumps on static timers—or rely on expensive cloud services and custom PCBs. This project designs, builds, and benchmarks a self-contained, energy-optimised single-plant CEA unit driven by standalone ESP32 closed-loop control.
+            </p>
+
+            <div class="rq-box">
+              <div class="rq-label">Primary Research Question</div>
+              <p class="rq-text">
+                "How much can an automated, sensor-driven ESP32 control system reduce daily energy consumption compared to a standard fixed-timer setup while maintaining ideal growing conditions?"
+              </p>
+            </div>
+
+            <div class="tag-row">
+              <span class="tech-tag tech-tag--accent">ESP32</span>
+              <span class="tech-tag tech-tag--accent">Closed-Loop Control</span>
+              <span class="tech-tag">3D Printing</span>
+              <span class="tech-tag">Perspex / Acrylic</span>
+              <span class="tech-tag">Multi-Sensor Array</span>
+              <span class="tech-tag">Energy Benchmarking</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Core Engineering Objectives from Chapter 1 -->
+        <div class="pillars-grid">
+          <div class="pillar">
+            <div class="pillar-num">01 // MECHANICAL</div>
+            <h4>Sealed Enclosure &amp; Safety</h4>
+            <p>Compact single-plant grow box built with 3D-printed parts and Perspex/acrylic panels, with strict physical isolation between AC mains, DC electronics, and water.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-num">02 // HARDWARE</div>
+            <h4>Standalone ESP32 Stack</h4>
+            <p>Accessible, no-custom-PCB architecture wiring ambient temperature, humidity, light, and deep root soil moisture sensors with fan/pump drivers, light relay, and LCD readout.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-num">03 // CONTROL</div>
+            <h4>Demand-Driven Logic</h4>
+            <p>Dynamic sensor-driven firmware reacting to real-time climate and biological transpiration demand—eliminating static-timer energy waste and cloud lock-in.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-num">04 // EVALUATION</div>
+            <h4>Energy &amp; Yield Testing</h4>
+            <p>Benchmarking daily electricity use (24–48h trials &amp; hardware power budgets), target-condition stability, and final crop harvest weight against fixed-timer baselines.</p>
+          </div>
+        </div>
+
+        <!-- Candidate Crops Strip -->
+        <div class="capstone-footer">
+          <span class="crop-label">Candidate Test Crops</span>
+          <div class="tag-row">
+            <span class="tech-tag">Microgreens (Rapid Prototyping)</span>
+            <span class="tech-tag">Butterhead Lettuce</span>
+            <span class="tech-tag">Basil</span>
+            <span class="tech-tag">Dwarf Cherry Tomato</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Additional Engineering Highlights / Future Build Log Slots -->
+      <div class="projects-grid" id="additionalProjects"></div>
     </section>
 
     <!-- =====================================================================
-         02 // EDUCATION & MISSION
+         02 // EDUCATION & SKILLS
          ===================================================================== -->
     <section class="section" id="education">
       <div class="section-head">
-        <span class="section-label">02 // Education &amp; Focus</span>
+        <span class="section-label">02 // Education &amp; Toolkit</span>
         <span class="section-rule" aria-hidden="true"></span>
       </div>
       <div class="two-col">
         <article class="info-card info-card--accent">
-          <div class="info-kicker">Education · Final Year</div>
+          <div class="info-kicker">Sep 2022 – Jul 2027 · Final Year</div>
           <h3 class="info-title">University of the West of England (UWE Bristol)</h3>
-          <div class="info-sub">Aerospace Engineering</div>
+          <div class="info-sub">Bachelor of Science, Engineering</div>
           <p class="info-meta">
             Greater Bristol Area, United Kingdom<br />
-            Exploring greener aviation, aerodynamic efficiency, propulsion concepts, and lightweight structural design.
+            Focused on sustainable green engineering, embedded automation, and energy-efficient smart farming technologies.
           </p>
+          <div class="tag-row">
+            <span class="tech-tag tech-tag--accent">Ansys Products</span>
+            <span class="tech-tag tech-tag--accent">Microsoft Excel</span>
+            <span class="tech-tag">ESP32 / Embedded</span>
+            <span class="tech-tag">3D Printing &amp; CAD</span>
+            <span class="tech-tag">Energy Modelling</span>
+          </div>
         </article>
 
         <article class="info-card">
-          <div class="info-kicker">Opportunities · Open to Work</div>
-          <h3 class="info-title">Graduate Aerospace Roles</h3>
+          <div class="info-kicker">Availability · Open to Work</div>
+          <h3 class="info-title">Graduate Engineering Roles</h3>
           <div class="info-sub">On-site &middot; Hybrid &middot; Remote</div>
           <p class="info-meta">
             Based across Greater Bristol &amp; Poole, UK.<br />
-            Interested in sustainable aviation R&amp;D, aerodynamics, mechanical/CAD design, and flight systems engineering.
+            Looking to contribute to sustainable engineering, green technology, agri-tech / CEA hardware, and practical product design teams.
           </p>
+          <div class="tag-row">
+            <span class="tech-tag">Sustainable Tech</span>
+            <span class="tech-tag">Agri-Tech / CEA</span>
+            <span class="tech-tag">Prototyping</span>
+            <span class="tech-tag">Control Systems</span>
+          </div>
         </article>
       </div>
     </section>
@@ -1315,7 +1620,7 @@
 
   <footer class="site-footer">
     <span><strong>KM</strong> &middot; KHUSHRAV MEDHORA</span>
-    <span>AEROSPACE ENGINEERING &middot; UWE BRISTOL</span>
+    <span>SUSTAINABLE ENGINEERING &middot; UWE BRISTOL</span>
   </footer>
 
   <!-- QR Code Modal -->
@@ -1336,116 +1641,52 @@
 
   <script>
     /* =========================================================================
-     * EASY PROFILE & PROJECTS CONFIG
-     * Swap in your real UWE project titles, CAD photos, and report URLs anytime!
+     * EASY PROFILE & BUILD LOG CONFIG
+     * Add your email, prototype photos, or extra university projects anytime!
      * ========================================================================= */
     const PROFILE = {
       name: "Khushrav Medhora",
-      role: "Aerospace Engineering Student",
+      role: "Engineering Student · UWE Bristol",
       phoneRaw: "07513856256",
-      email: "" // Optional: add your email here to show it in the Contact band
+      email: "" // Optional: add your email here to display it in the Contact band
     };
 
-    const PROJECTS = [
+    const HIGHLIGHTS = [
       {
-        badge: "Final Year Focus",
-        title: "Greener Aviation Research",
+        badge: "Chapter 1 · Complete",
+        title: "CEA Energy Conservation Study",
         description:
-          "Final-year aerospace engineering research investigating sustainable aviation pathways, propulsion efficiency, and lower-emission flight concepts.",
-        tags: ["Greener Aviation", "Propulsion", "Sustainability"],
-        schematic: "propulsion",
-        image: "",
-        url: ""
+          "Quantifying electrical power savings of demand-driven sensor rules over wasteful fixed-timer loops in compact indoor food production.",
+        tags: ["Net Zero", "Power Budgeting", "24–48h Trials"]
       },
       {
-        badge: "Aerodynamics",
-        title: "Airfoil & Flow Optimization",
+        badge: "Modular Hardware",
+        title: "Accessible No-PCB Architecture",
         description:
-          "Aerodynamic performance study analyzing lift-to-drag ratios, pressure distribution, and boundary-layer behavior.",
-        tags: ["CFD", "Aerodynamics", "MATLAB"],
-        schematic: "airfoil",
-        image: "",
-        url: ""
+          "Reproducible, low-cost ESP32 wiring and safe AC/DC isolation framework designed for rapid student and hobbyist prototyping.",
+        tags: ["ESP32", "Safety Isolation", "LCD Telemetry"]
       },
       {
-        badge: "CAD & Structures",
-        title: "Lightweight Airframe Concept",
+        badge: "Simulation & Analysis",
+        title: "Engineering Modelling & Data",
         description:
-          "Precision CAD modelling and structural design focused on mass reduction, load-path integrity, and manufacturability.",
-        tags: ["CAD", "Structures", "FEA"],
-        schematic: "airframe",
-        image: "",
-        url: ""
+          "Combining Ansys simulation tools and structured Excel performance modelling to validate enclosure design and benchmark results.",
+        tags: ["Ansys Products", "Microsoft Excel", "Benchmarking"]
       }
     ];
 
-    const SCHEMATICS = {
-      propulsion: `
-        <svg viewBox="0 0 360 185" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <g stroke="rgba(255,255,255,0.055)" stroke-width="1">
-            <line x1="0" y1="46" x2="360" y2="46"/><line x1="0" y1="92" x2="360" y2="92"/><line x1="0" y1="138" x2="360" y2="138"/>
-            <line x1="90" y1="0" x2="90" y2="185"/><line x1="180" y1="0" x2="180" y2="185"/><line x1="270" y1="0" x2="270" y2="185"/>
-          </g>
-          <path d="M 78 58 C 134 46, 214 48, 276 66 L 266 76 C 212 62, 138 60, 84 70 Z" stroke="#FAFAFC" stroke-opacity="0.72" stroke-width="1.5" fill="rgba(255,255,255,0.04)"/>
-          <path d="M 78 126 C 134 138, 214 136, 276 118 L 266 108 C 212 122, 138 124, 84 114 Z" stroke="#FAFAFC" stroke-opacity="0.72" stroke-width="1.5" fill="rgba(255,255,255,0.04)"/>
-          <ellipse cx="120" cy="92" rx="10" ry="28" stroke="#FF5500" stroke-width="1.8"/>
-          <path d="M 120 72 L 246 82 L 262 92 L 246 102 L 120 112 Z" stroke="#FF5500" stroke-opacity="0.88" stroke-width="1.4" fill="rgba(255,85,0,0.12)"/>
-          <path d="M 22 92 L 338 92" stroke="#FF5500" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="6 5"/>
-          <path d="M 282 80 C 306 78, 324 76, 344 72" stroke="#FF5500" stroke-width="1.4" stroke-opacity="0.8"/>
-          <path d="M 282 104 C 306 106, 324 108, 344 112" stroke="#FF5500" stroke-width="1.4" stroke-opacity="0.8"/>
-        </svg>`,
-      airfoil: `
-        <svg viewBox="0 0 360 185" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <g stroke="rgba(255,255,255,0.055)" stroke-width="1">
-            <line x1="0" y1="46" x2="360" y2="46"/><line x1="0" y1="92" x2="360" y2="92"/><line x1="0" y1="138" x2="360" y2="138"/>
-            <line x1="90" y1="0" x2="90" y2="185"/><line x1="180" y1="0" x2="180" y2="185"/><line x1="270" y1="0" x2="270" y2="185"/>
-          </g>
-          <path d="M 18 58 C 95 56, 140 28, 212 52 C 266 68, 305 74, 344 74" stroke="#FF5500" stroke-opacity="0.72" stroke-width="1.4"/>
-          <path d="M 18 76 C 90 74, 136 48, 210 68 C 268 82, 308 86, 344 86" stroke="rgba(255,255,255,0.28)" stroke-width="1.1"/>
-          <path d="M 18 128 C 110 128, 185 122, 344 116" stroke="rgba(255,255,255,0.22)" stroke-width="1.1"/>
-          <path d="M 88 102 C 92 78, 148 62, 280 102 C 192 112, 98 120, 88 102 Z" stroke="#FAFAFC" stroke-width="1.8" fill="rgba(255,85,0,0.16)"/>
-          <line x1="88" y1="102" x2="280" y2="102" stroke="#FF5500" stroke-width="1.2" stroke-dasharray="4 4"/>
-          <line x1="150" y1="94" x2="150" y2="38" stroke="#FF5500" stroke-width="1.8"/>
-          <polyline points="144 45 150 37 156 45" stroke="#FF5500" stroke-width="1.8"/>
-        </svg>`,
-      airframe: `
-        <svg viewBox="0 0 360 185" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <g stroke="rgba(255,255,255,0.055)" stroke-width="1">
-            <line x1="0" y1="46" x2="360" y2="46"/><line x1="0" y1="92" x2="360" y2="92"/><line x1="0" y1="138" x2="360" y2="138"/>
-            <line x1="90" y1="0" x2="90" y2="185"/><line x1="180" y1="0" x2="180" y2="185"/><line x1="270" y1="0" x2="270" y2="185"/>
-          </g>
-          <polygon points="48,128 312,68 312,110 48,146" stroke="#FAFAFC" stroke-opacity="0.82" stroke-width="1.6" fill="rgba(255,255,255,0.03)"/>
-          <path d="M 48 128 L 114 138 L 114 112 L 180 128 L 180 96 L 246 118 L 246 82 L 312 110" stroke="#FF5500" stroke-width="1.5"/>
-          <circle cx="48" cy="128" r="3.5" fill="#FF5500"/>
-          <circle cx="180" cy="96" r="3.5" fill="#FF5500"/>
-          <circle cx="312" cy="68" r="3.5" fill="#FF5500"/>
-        </svg>`
-    };
-
-    // Render Projects
-    document.getElementById("projectsGrid").innerHTML = PROJECTS.map((p) => {
-      const hasLink = p.url && p.url.trim() !== "";
-      const tag = hasLink ? "a" : "article";
-      const attrs = hasLink ? `href="${p.url}" target="_blank" rel="noopener noreferrer"` : "";
-      const media = p.image
-        ? `<img src="${p.image}" alt="${p.title}" loading="lazy" />`
-        : (SCHEMATICS[p.schematic] || SCHEMATICS.airfoil);
-      const tags = p.tags.map((t) => `<span class="tech-tag">${t}</span>`).join("");
-
-      return `
-        <${tag} class="project-card" ${attrs}>
-          <div class="project-media">
-            ${media}
-            <span class="project-badge">${p.badge}</span>
-          </div>
-          <div class="project-body">
-            <h3 class="project-title">${p.title}</h3>
-            <p class="project-desc">${p.description}</p>
-            <div class="project-tags">${tags}</div>
-          </div>
-        </${tag}>
-      `;
-    }).join("");
+    document.getElementById("additionalProjects").innerHTML = HIGHLIGHTS.map((item) => `
+      <article class="mini-project">
+        <div class="mini-project-top">
+          <span class="mini-badge">${item.badge}</span>
+        </div>
+        <h3>${item.title}</h3>
+        <p>${item.description}</p>
+        <div class="tag-row">
+          ${item.tags.map((t) => `<span class="tech-tag">${t}</span>`).join("")}
+        </div>
+      </article>
+    `).join("");
 
     // Optional Email
     if (PROFILE.email && PROFILE.email.trim() !== "") {
@@ -1488,7 +1729,7 @@
     document.getElementById("shareBtn").addEventListener("click", async () => {
       const shareData = {
         title: PROFILE.name,
-        text: `${PROFILE.name} — Aerospace Engineering (UWE Bristol)`,
+        text: `${PROFILE.name} — Engineering Student (UWE Bristol) · Sustainable Engineering & CEA`,
         url: window.location.href
       };
       if (navigator.share && window.location.protocol.startsWith("http")) {
