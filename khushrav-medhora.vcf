@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Medhora;Khushrav;;;
+FN:Khushrav Medhora
+TITLE:Engineering Student
+TEL;TYPE=CELL,VOICE:+447513856256
+item1.URL:https://www.linkedin.com/in/khushrav-medhora-563988240/
+item1.X-ABLabel:LinkedIn
+item2.URL:https://www.instagram.com/khushrav_/
+item2.X-ABLabel:Instagram
+NOTE:Engineering Student
+END:VCARD
