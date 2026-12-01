@@ -6,16 +6,16 @@
   <meta name="theme-color" content="#08080A" />
   <meta
     name="description"
-    content="Khushrav Medhora — Final-year Aerospace Engineering Student at UWE Bristol exploring greener aviation. Digital Business Card & Engineering Portfolio."
+    content="I'm Khushrav Medhora, an Aerospace Engineering student at UWE Bristol exploring greener aviation. Digital Business Card & Engineering Portfolio."
   />
 
   <!-- Social / Link Preview -->
-  <meta property="og:title" content="Khushrav Medhora — Aerospace Engineering" />
+  <meta property="og:title" content="Khushrav Medhora — Aerospace Engineering Portfolio" />
   <meta property="og:description" content="Final-year Aerospace Engineering student at UWE Bristol · Exploring Greener Aviation" />
   <meta property="og:type" content="profile" />
   <meta property="og:image" content="https://khushravmedhora.github.io/card/assets/profile.jpg" />
 
-  <title>Khushrav Medhora — Aerospace Engineering Portfolio &amp; Card</title>
+  <title>Khushrav Medhora's Portfolio — Aerospace Engineering</title>
 
   <!-- Inline KM Monogram Favicon -->
   <link
@@ -34,23 +34,20 @@
 
   <style>
     :root {
-      --bg: #08080A;
-      --surface: #111116;
-      --surface-2: #18181F;
-      --surface-hover: #21212B;
-      --border: #262632;
-      --border-strong: #3B3B4C;
+      --bg: #08080B;
+      --bg-elevated: #0F0F14;
+      --surface: #14141B;
+      --surface-2: #1B1B24;
+      --surface-hover: #242430;
+      --border: #272734;
+      --border-strong: #3C3C4E;
       --text: #FAFAFC;
-      --text-soft: #D4D4DF;
-      --text-muted: #B0B0C0;
+      --text-soft: #D6D6E2;
+      --text-muted: #A9A9BA;
       --accent: #FF5500;
       --accent-bright: #FF7129;
       --accent-glow: rgba(255, 85, 0, 0.28);
       --accent-soft: rgba(255, 85, 0, 0.13);
-      --radius-xl: 28px;
-      --radius-lg: 20px;
-      --radius-md: 14px;
-      --radius-sm: 10px;
       --font-sans: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
     }
@@ -74,56 +71,62 @@
       min-height: 100vh;
       background-color: var(--bg);
       background-image:
-        radial-gradient(800px circle at 50% -10%, rgba(255, 85, 0, 0.16), transparent 60%),
-        radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px);
-      background-size: 100% 100%, 26px 26px;
+        radial-gradient(900px circle at 78% 12%, rgba(255, 85, 0, 0.11), transparent 58%),
+        radial-gradient(700px circle at 18% 8%, rgba(255, 85, 0, 0.08), transparent 55%),
+        radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 28px 28px;
       overflow-x: hidden;
-      padding-bottom: max(48px, env(safe-area-inset-bottom));
+      padding-bottom: max(56px, env(safe-area-inset-bottom));
     }
 
-    /* Sticky Top Navigation */
+    /* =========================================================================
+     * TOP NAVBAR (Clean 3-zone editorial header inspired by Davis Ryan)
+     * ========================================================================= */
     .navbar {
       position: sticky;
       top: 0;
       z-index: 40;
-      background: rgba(8, 8, 10, 0.82);
+      background: rgba(8, 8, 11, 0.84);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       border-bottom: 1px solid rgba(255, 255, 255, 0.06);
     }
 
     .navbar-inner {
-      max-width: 980px;
+      max-width: 1200px;
       margin: 0 auto;
-      padding: 10px 16px;
-      display: flex;
+      padding: 12px 20px;
+      display: grid;
+      grid-template-columns: auto 1fr auto;
       align-items: center;
-      justify-content: space-between;
       gap: 12px;
     }
 
-    .brand {
-      display: inline-flex;
+    .nav-left {
+      display: flex;
       align-items: center;
-      gap: 10px;
-      text-decoration: none;
-      color: var(--text);
+      gap: 22px;
     }
 
     .brand-mark {
-      width: 40px;
-      height: 40px;
-      border-radius: 11px;
-      background: linear-gradient(145deg, #1B1B24, #0E0E13);
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(145deg, #1D1D27, #0E0E14);
       border: 1.5px solid var(--border-strong);
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      font-size: 16px;
+      text-decoration: none;
+      color: var(--text);
+      font-size: 15px;
       font-weight: 700;
       letter-spacing: -0.04em;
-      position: relative;
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+      transition: border-color 0.18s ease;
+    }
+
+    .brand-mark:hover {
+      border-color: var(--accent);
     }
 
     .brand-mark em {
@@ -131,65 +134,61 @@
       color: var(--accent);
     }
 
-    .brand-text {
-      display: flex;
-      flex-direction: column;
-      line-height: 1.15;
-    }
-
-    .brand-name {
-      font-size: 14px;
-      font-weight: 700;
-      letter-spacing: -0.01em;
-    }
-
-    .brand-sub {
-      font-family: var(--font-mono);
-      font-size: 10px;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--accent-bright);
-    }
-
     .nav-links {
       display: none;
       align-items: center;
-      gap: 6px;
+      gap: 20px;
     }
 
     .nav-links a {
       text-decoration: none;
       color: var(--text-muted);
-      font-family: var(--font-mono);
-      font-size: 12px;
+      font-size: 14px;
       font-weight: 500;
-      padding: 8px 12px;
-      border-radius: 999px;
-      transition: color 0.18s ease, background-color 0.18s ease;
+      padding: 6px 0;
+      border-bottom: 2px solid transparent;
+      transition: color 0.18s ease, border-color 0.18s ease;
     }
 
-    .nav-links a:hover {
+    .nav-links a:hover,
+    .nav-links a.active {
       color: var(--text);
-      background: rgba(255, 255, 255, 0.05);
+      border-bottom-color: var(--accent);
     }
 
-    .nav-actions {
+    .nav-center {
+      text-align: center;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text);
+      text-decoration: none;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .nav-center span {
+      color: var(--accent-bright);
+    }
+
+    .nav-right {
       display: flex;
       align-items: center;
       gap: 8px;
     }
 
-    /* >= 44px WCAG/HIG mobile tap target */
     .icon-btn {
-      width: 44px;
-      height: 44px;
-      border-radius: 12px;
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
       border: 1px solid var(--border);
-      background: var(--surface-2);
+      background: var(--surface);
       color: var(--text);
       display: inline-flex;
       align-items: center;
       justify-content: center;
+      text-decoration: none;
       cursor: pointer;
       transition: border-color 0.18s ease, background-color 0.18s ease, color 0.18s ease, transform 0.12s ease;
     }
@@ -204,505 +203,400 @@
       transform: scale(0.94);
     }
 
-    /* Main Layout Wrapper */
-    .page {
-      max-width: 980px;
-      margin: 0 auto;
-      padding: 18px 16px 0;
+    .nav-social-desktop {
+      display: none;
     }
 
     /* =========================================================================
-     * HERO / NFC BUSINESS CARD COVER (Curved Arch + Centered Circular Portrait)
+     * EDITORIAL SPLIT HERO (Davis Ryan Aerospace + Visme Curved Portrait)
      * ========================================================================= */
-    .hero-card {
-      max-width: 680px;
-      margin: 0 auto 36px;
-      background: linear-gradient(180deg, #131319 0%, #0D0D12 100%);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-xl);
-      overflow: hidden;
-      position: relative;
-      box-shadow:
-        0 32px 90px rgba(0, 0, 0, 0.72),
-        0 0 0 1px rgba(255, 255, 255, 0.03) inset;
-      animation: fadeUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
     }
 
-    @keyframes fadeUp {
-      from {
-        opacity: 0;
-        transform: translateY(16px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
+    .hero {
+      position: relative;
+      padding: 20px 0 44px;
+      overflow-x: clip;
     }
 
-    /* Curved Dark Aerospace Arch Banner (Visme-inspired geometry in obsidian/orange) */
-    .hero-banner {
+    /* Mobile Curved Cover Arch (Visme-inspired top sweep visible on mobile) */
+    .mobile-arch {
       position: relative;
-      height: 150px;
+      margin: 0 -20px;
+      height: 132px;
       background:
-        radial-gradient(360px circle at 50% 0%, rgba(255, 85, 0, 0.30), transparent 72%),
-        linear-gradient(180deg, #1D1E28 0%, #101118 100%);
+        radial-gradient(320px circle at 50% 0%, rgba(255, 85, 0, 0.30), transparent 72%),
+        linear-gradient(180deg, #1C1D28 0%, #101118 100%);
       overflow: hidden;
     }
 
-    .hero-banner-svg {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      pointer-events: none;
-    }
-
-    .hero-curve {
+    .mobile-arch svg.arch-cut {
       position: absolute;
       left: 0;
       right: 0;
       bottom: -1px;
       width: 100%;
-      height: 46px;
+      height: 44px;
       display: block;
-      pointer-events: none;
     }
 
-    /* Top orange precision hairline */
-    .hero-card::before {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: 20%;
-      right: 20%;
-      height: 2px;
-      background: linear-gradient(90deg, transparent, var(--accent), transparent);
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    /* Portrait Column */
+    .hero-portrait-col {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      margin-top: -86px;
       z-index: 3;
     }
 
-    /* Centered Portrait Overlapping Curve */
-    .portrait-wrap {
-      position: relative;
-      z-index: 4;
-      display: flex;
-      justify-content: center;
-      margin-top: -76px;
-      margin-bottom: 16px;
-    }
-
-    .portrait-ring {
-      width: 138px;
-      height: 138px;
+    /* On mobile: Visme-style centered circular portrait with orange accent ring */
+    .portrait-frame {
+      width: 152px;
+      height: 152px;
       border-radius: 50%;
       padding: 4px;
-      background: linear-gradient(145deg, var(--accent) 0%, #3A2218 52%, var(--accent-bright) 100%);
+      background: linear-gradient(145deg, var(--accent) 0%, #3A2016 55%, var(--accent-bright) 100%);
       box-shadow:
-        0 18px 40px rgba(0, 0, 0, 0.72),
-        0 0 28px rgba(255, 85, 0, 0.22);
+        0 20px 44px rgba(0, 0, 0, 0.72),
+        0 0 32px rgba(255, 85, 0, 0.22);
       position: relative;
     }
 
-    .portrait-inner {
+    .portrait-frame-inner {
       width: 100%;
       height: 100%;
-      border-radius: 50%;
+      border-radius: inherit;
       overflow: hidden;
-      border: 4px solid #121218;
-      background: #1A1A22;
+      border: 4px solid var(--bg);
+      background: #171720;
     }
 
-    .portrait-inner img {
+    .portrait-frame-inner img {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: center 22%;
+      object-position: center 20%;
       display: block;
     }
 
-    .portrait-km {
+    .portrait-badge {
       position: absolute;
       right: 2px;
       bottom: 4px;
-      width: 34px;
-      height: 34px;
+      width: 38px;
+      height: 38px;
       border-radius: 50%;
-      background: #0B0B0F;
+      background: #0B0B10;
       border: 2px solid var(--accent);
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      font-size: 12px;
+      font-size: 13px;
       font-weight: 700;
       letter-spacing: -0.04em;
       color: var(--text);
-      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.65);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.7);
     }
 
-    .portrait-km em {
+    .portrait-badge em {
       font-style: normal;
       color: var(--accent);
     }
 
-    /* Hero Body */
-    .hero-body {
-      padding: 0 22px 26px;
-      text-align: center;
+    /* Right Editorial Column with Floating Aerospace CAD Wireframes */
+    .hero-copy-col {
       position: relative;
-      z-index: 2;
+      text-align: center;
+      padding: 4px 0 12px;
+      min-width: 0;
     }
 
-    /* Subtle architectural watermark (inspired by the Visme cover) */
+    /* Giant subtle PORTFOLIO watermark (Visme inspiration) */
     .hero-watermark {
       position: absolute;
       left: 50%;
-      bottom: 14px;
+      bottom: -8px;
       transform: translateX(-50%);
-      font-size: clamp(54px, 14vw, 96px);
+      font-size: clamp(46px, 12vw, 108px);
       font-weight: 700;
       letter-spacing: 0.14em;
       text-transform: uppercase;
-      color: rgba(255, 255, 255, 0.025);
+      color: rgba(255, 255, 255, 0.028);
       white-space: nowrap;
       pointer-events: none;
       user-select: none;
       z-index: 0;
+      max-width: 100vw;
+      overflow: hidden;
     }
 
-    .hero-content {
+    /* Floating CAD Technical Line-Art Illustrations (Davis Ryan inspiration!) */
+    .cad-float {
+      position: absolute;
+      pointer-events: none;
+      user-select: none;
+      z-index: 1;
+      display: none;
+    }
+
+    .cad-float--top-right {
+      top: -36px;
+      right: -10px;
+      width: 158px;
+      opacity: 0.92;
+    }
+
+    .cad-float--bottom-left {
+      bottom: 42px;
+      left: -30px;
+      width: 162px;
+      opacity: 0.88;
+    }
+
+    .cad-float--bottom-right {
+      bottom: 34px;
+      right: -16px;
+      width: 150px;
+      opacity: 0.92;
+    }
+
+    .hero-copy-inner {
       position: relative;
       z-index: 2;
-    }
-
-    .hero-name {
-      font-size: clamp(28px, 6.5vw, 38px);
-      font-weight: 700;
-      letter-spacing: -0.03em;
-      line-height: 1.1;
-      color: var(--text);
-      margin-bottom: 8px;
-    }
-
-    .hero-title {
-      font-family: var(--font-mono);
-      font-size: clamp(12px, 3vw, 13.5px);
-      font-weight: 600;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--accent-bright);
-      margin-bottom: 10px;
-    }
-
-    .hero-sub {
-      font-size: 13.5px;
-      color: var(--text-soft);
-      line-height: 1.5;
-      max-width: 440px;
-      margin: 0 auto 14px;
-    }
-
-    /* Precision divider inspired by reference */
-    .hero-divider {
-      width: 72px;
-      height: 2px;
-      margin: 0 auto 16px;
-      background: linear-gradient(90deg, transparent, var(--accent), transparent);
-      border-radius: 2px;
-    }
-
-    .status-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 7px 13px;
-      border-radius: 999px;
-      background: rgba(255, 85, 0, 0.10);
-      border: 1px solid rgba(255, 85, 0, 0.30);
-      font-family: var(--font-mono);
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 0.05em;
-      color: #FFD1BA;
-      margin-bottom: 22px;
-    }
-
-    .status-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--accent);
-      box-shadow: 0 0 10px var(--accent);
-      flex-shrink: 0;
-    }
-
-    /* Primary & Quick NFC Actions */
-    .cta-stack {
-      max-width: 420px;
+      max-width: 520px;
       margin: 0 auto;
     }
 
-    .cta-primary {
-      width: 100%;
-      height: 54px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      background: var(--accent);
-      color: #09090B;
-      font-family: var(--font-sans);
-      font-size: 15.5px;
+    .hero-headline {
+      font-size: clamp(26px, 6.8vw, 48px);
       font-weight: 700;
-      letter-spacing: 0.01em;
-      text-decoration: none;
-      border-radius: var(--radius-md);
-      box-shadow: 0 12px 30px var(--accent-glow);
-      transition: background-color 0.18s ease, transform 0.12s ease, box-shadow 0.18s ease;
-      margin-bottom: 10px;
-    }
-
-    .cta-primary:hover {
-      background: var(--accent-bright);
-      box-shadow: 0 14px 36px rgba(255, 85, 0, 0.38);
-    }
-
-    .cta-primary:active {
-      transform: scale(0.985);
-    }
-
-    .quick-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
+      letter-spacing: -0.035em;
+      line-height: 1.08;
+      color: var(--text);
       margin-bottom: 14px;
     }
 
-    .quick-btn {
-      height: 46px;
+    .hero-headline span {
+      color: var(--accent-bright);
+    }
+
+    .hero-role-tag {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent-bright);
+      margin-bottom: 14px;
+    }
+
+    .hero-divider {
+      width: 78px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--accent), transparent);
+      margin: 0 auto 16px;
+    }
+
+    .hero-bio {
+      font-size: 15px;
+      line-height: 1.62;
+      color: var(--text-soft);
+      margin: 0 auto 12px;
+      max-width: 470px;
+    }
+
+    .hero-bio-secondary {
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--text-muted);
+      margin: 0 auto 24px;
+      max-width: 450px;
+    }
+
+    /* Stacked Notched Pill CTA Buttons (Direct homage to Davis Ryan's asymmetric buttons!) */
+    .notched-stack {
       display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 11px;
+      max-width: 280px;
+      margin: 0 auto 20px;
+    }
+
+    .btn-notched {
+      width: 100%;
+      height: 48px;
+      display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 7px;
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      color: var(--text);
-      font-family: var(--font-sans);
-      font-size: 13.5px;
-      font-weight: 600;
+      gap: 9px;
       text-decoration: none;
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      border-radius: 18px 4px 18px 4px;
       cursor: pointer;
-      transition: border-color 0.18s ease, background-color 0.18s ease, transform 0.12s ease;
+      transition: transform 0.14s ease, background-color 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease, color 0.18s ease;
     }
 
-    .quick-btn svg {
-      color: var(--accent-bright);
-      flex-shrink: 0;
+    .btn-notched:active {
+      transform: scale(0.98);
     }
 
-    .quick-btn:hover {
+    .btn-notched--primary {
+      background: var(--accent);
+      color: #08080B;
+      border: 1.5px solid var(--accent);
+      box-shadow: 0 10px 28px var(--accent-glow);
+      font-weight: 700;
+    }
+
+    .btn-notched--primary:hover {
+      background: var(--accent-bright);
+      border-color: var(--accent-bright);
+      box-shadow: 0 14px 36px rgba(255, 85, 0, 0.38);
+      transform: translateY(-1px);
+    }
+
+    .btn-notched--dark {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1.5px solid var(--border-strong);
+    }
+
+    .btn-notched--dark:hover {
       background: var(--surface-hover);
       border-color: var(--accent);
+      color: var(--accent-bright);
+      transform: translateY(-1px);
     }
 
-    .quick-btn:active {
-      transform: scale(0.97);
-    }
-
-    .social-row {
+    /* Direct Phone + Social Strip (Visme-inspired clean contact row) */
+    .hero-contact-strip {
       display: flex;
       align-items: center;
       justify-content: center;
       gap: 10px;
       flex-wrap: wrap;
-    }
-
-    .social-pill {
-      height: 44px;
-      padding: 0 16px;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      border-radius: 12px;
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid var(--border);
-      color: var(--text);
-      font-size: 13.5px;
-      font-weight: 600;
-      text-decoration: none;
-      transition: border-color 0.18s ease, background-color 0.18s ease, color 0.18s ease;
-    }
-
-    .social-pill:hover {
-      border-color: var(--accent);
-      background: var(--surface-hover);
-      color: var(--accent-bright);
-    }
-
-    .scroll-cue {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      margin-top: 18px;
       font-family: var(--font-mono);
-      font-size: 11px;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--text-muted);
-      text-decoration: none;
-      padding: 8px 12px;
-      border-radius: 999px;
-      transition: color 0.18s ease;
+      font-size: 12.5px;
+      color: var(--text-soft);
     }
 
-    .scroll-cue:hover {
+    .contact-chip {
+      height: 40px;
+      padding: 0 13px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text-soft);
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      text-decoration: none;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: border-color 0.18s ease, color 0.18s ease, background-color 0.18s ease;
+    }
+
+    .contact-chip svg {
       color: var(--accent-bright);
+      flex-shrink: 0;
+    }
+
+    .contact-chip:hover {
+      border-color: var(--accent);
+      color: var(--text);
+      background: var(--surface-2);
     }
 
     /* =========================================================================
-     * PORTFOLIO SECTIONS
+     * PORTFOLIO SECTIONS BELOW THE FOLD
      * ========================================================================= */
     .section {
-      margin-bottom: 42px;
-      scroll-margin-top: 76px;
+      padding: 36px 0;
+      scroll-margin-top: 72px;
     }
 
     .section-head {
       display: flex;
       align-items: center;
-      gap: 12px;
-      margin-bottom: 18px;
+      gap: 14px;
+      margin-bottom: 22px;
     }
 
-    .section-num {
+    .section-label {
       font-family: var(--font-mono);
-      font-size: 11.5px;
+      font-size: 12px;
       font-weight: 600;
-      letter-spacing: 0.14em;
+      letter-spacing: 0.15em;
       text-transform: uppercase;
       color: var(--accent-bright);
       white-space: nowrap;
     }
 
-    .section-line {
+    .section-rule {
       flex: 1;
       height: 1px;
       background: linear-gradient(90deg, var(--border-strong), transparent);
     }
 
-    .panel {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 22px;
-    }
-
-    /* About Section */
-    .about-headline {
-      font-size: clamp(20px, 4.5vw, 26px);
-      font-weight: 700;
-      letter-spacing: -0.025em;
-      line-height: 1.25;
-      margin-bottom: 12px;
-    }
-
-    .about-headline span {
-      color: var(--accent-bright);
-    }
-
-    .about-copy {
-      font-size: 15px;
-      line-height: 1.65;
-      color: var(--text-soft);
-      margin-bottom: 20px;
-      max-width: 68ch;
-    }
-
+    /* Telemetry Specs Bar */
     .specs-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 10px;
+      gap: 12px;
     }
 
     .spec-tile {
-      background: var(--surface-2);
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 14px;
+      border-radius: 16px;
+      padding: 16px 18px;
     }
 
     .spec-key {
       font-family: var(--font-mono);
       font-size: 10.5px;
       font-weight: 600;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--text-muted);
-      margin-bottom: 4px;
+      margin-bottom: 5px;
     }
 
     .spec-val {
-      font-size: 14px;
+      font-size: 15px;
       font-weight: 600;
       color: var(--text);
-      line-height: 1.3;
     }
 
-    /* Focus Areas Grid */
-    .focus-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
-    }
-
-    .focus-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 20px;
-      transition: border-color 0.2s ease, transform 0.16s ease;
-    }
-
-    .focus-card:hover {
-      border-color: rgba(255, 85, 0, 0.55);
-      transform: translateY(-2px);
-    }
-
-    .focus-icon {
-      width: 44px;
-      height: 44px;
-      border-radius: 12px;
-      background: var(--accent-soft);
-      border: 1px solid rgba(255, 85, 0, 0.28);
-      color: var(--accent-bright);
-      display: grid;
-      place-items: center;
-      margin-bottom: 14px;
-    }
-
-    .focus-card h3 {
-      font-size: 17px;
-      font-weight: 700;
-      letter-spacing: -0.015em;
-      margin-bottom: 6px;
-    }
-
-    .focus-card p {
-      font-size: 14px;
-      line-height: 1.55;
-      color: var(--text-muted);
-    }
-
-    /* Projects Showcase */
+    /* Projects Grid */
     .projects-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 16px;
+      gap: 18px;
     }
 
     .project-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
+      border-radius: 20px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
@@ -711,36 +605,28 @@
       transition: border-color 0.2s ease, transform 0.18s ease, box-shadow 0.2s ease;
     }
 
-    a.project-card:hover {
-      border-color: var(--accent);
+    .project-card:hover {
+      border-color: rgba(255, 85, 0, 0.65);
       transform: translateY(-3px);
-      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.5);
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.52);
     }
 
     .project-media {
       position: relative;
-      height: 168px;
+      height: 188px;
       background:
-        radial-gradient(240px circle at 85% 15%, rgba(255, 85, 0, 0.16), transparent 70%),
-        linear-gradient(145deg, #16161F 0%, #0D0D12 100%);
+        radial-gradient(240px circle at 85% 15%, rgba(255, 85, 0, 0.15), transparent 70%),
+        linear-gradient(145deg, #171722 0%, #0D0D13 100%);
       border-bottom: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: center;
       overflow: hidden;
     }
 
-    .project-media img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
+    .project-media img,
     .project-media svg {
       width: 100%;
       height: 100%;
       display: block;
+      object-fit: cover;
     }
 
     .project-badge {
@@ -749,44 +635,35 @@
       left: 12px;
       padding: 5px 10px;
       border-radius: 999px;
-      background: rgba(8, 8, 10, 0.82);
-      border: 1px solid rgba(255, 85, 0, 0.4);
+      background: rgba(8, 8, 11, 0.85);
+      border: 1px solid rgba(255, 85, 0, 0.42);
       font-family: var(--font-mono);
       font-size: 10px;
       font-weight: 600;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--accent-bright);
-      backdrop-filter: blur(6px);
     }
 
     .project-body {
-      padding: 18px 20px 20px;
+      padding: 20px;
       display: flex;
       flex-direction: column;
       flex: 1;
     }
 
-    .project-title-row {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 8px;
-    }
-
     .project-title {
-      font-size: 17.5px;
+      font-size: 18px;
       font-weight: 700;
       letter-spacing: -0.015em;
-      line-height: 1.25;
+      margin-bottom: 8px;
     }
 
     .project-desc {
       font-size: 14px;
-      line-height: 1.55;
+      line-height: 1.58;
       color: var(--text-muted);
-      margin-bottom: 14px;
+      margin-bottom: 16px;
       flex: 1;
     }
 
@@ -799,158 +676,113 @@
     .tech-tag {
       font-family: var(--font-mono);
       font-size: 11px;
-      font-weight: 500;
       color: var(--text-soft);
       background: var(--surface-2);
       border: 1px solid var(--border);
-      padding: 4px 9px;
+      padding: 4px 10px;
       border-radius: 8px;
     }
 
-    /* Education Card */
-    .edu-card {
+    /* Education & Focus Split */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .info-card {
       background: var(--surface);
       border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+    }
+
+    .info-card--accent {
       border-left: 3px solid var(--accent);
-      border-radius: var(--radius-lg);
-      padding: 20px 22px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
     }
 
-    .edu-top {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .edu-school {
-      font-size: 18px;
-      font-weight: 700;
-      letter-spacing: -0.015em;
-    }
-
-    .edu-pill {
+    .info-kicker {
       font-family: var(--font-mono);
       font-size: 11px;
       font-weight: 600;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--accent-bright);
-      background: var(--accent-soft);
-      border: 1px solid rgba(255, 85, 0, 0.3);
-      padding: 5px 10px;
-      border-radius: 999px;
+      margin-bottom: 8px;
     }
 
-    .edu-degree {
+    .info-title {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+
+    .info-sub {
       font-size: 15px;
-      font-weight: 600;
       color: var(--text-soft);
+      margin-bottom: 10px;
     }
 
-    .edu-meta {
+    .info-meta {
       font-family: var(--font-mono);
       font-size: 12px;
       color: var(--text-muted);
+      line-height: 1.6;
     }
 
-    /* Direct Contact Card */
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 10px;
-    }
-
-    .contact-row {
+    /* Contact Footer Band */
+    .contact-band {
+      background: linear-gradient(135deg, rgba(255, 85, 0, 0.12) 0%, var(--surface) 55%);
+      border: 1px solid rgba(255, 85, 0, 0.30);
+      border-radius: 24px;
+      padding: 28px 24px;
       display: flex;
-      align-items: center;
+      flex-direction: column;
+      align-items: flex-start;
       justify-content: space-between;
-      gap: 12px;
-      padding: 14px 16px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
+      gap: 20px;
     }
 
-    .contact-info {
+    .contact-band h2 {
+      font-size: clamp(22px, 4vw, 28px);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      margin-bottom: 6px;
+    }
+
+    .contact-band p {
+      font-size: 14.5px;
+      color: var(--text-soft);
+      max-width: 520px;
+    }
+
+    .contact-band-actions {
       display: flex;
-      align-items: center;
-      gap: 12px;
-      min-width: 0;
+      flex-wrap: wrap;
+      gap: 10px;
+      width: 100%;
     }
 
-    .contact-icon {
-      width: 40px;
-      height: 40px;
-      border-radius: 11px;
-      background: var(--accent-soft);
-      color: var(--accent-bright);
-      display: grid;
-      place-items: center;
-      flex-shrink: 0;
+    .contact-band-actions .btn-notched {
+      width: auto;
+      padding: 0 22px;
+      flex: 1 1 160px;
     }
 
-    .contact-label {
-      font-family: var(--font-mono);
-      font-size: 10.5px;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--text-muted);
-      margin-bottom: 2px;
-    }
-
-    .contact-value {
-      font-size: 15px;
-      font-weight: 600;
-      color: var(--text);
-      text-decoration: none;
-      display: block;
-      word-break: break-word;
-    }
-
-    .contact-value:hover {
-      color: var(--accent-bright);
-    }
-
-    /* >= 44px mobile tap target for Copy */
-    .copy-chip {
-      flex-shrink: 0;
-      min-height: 40px;
-      padding: 0 15px;
-      border-radius: 10px;
-      border: 1px solid var(--border-strong);
-      background: var(--surface-2);
-      color: var(--text);
-      font-family: var(--font-mono);
-      font-size: 12px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.16s ease;
-    }
-
-    .copy-chip:hover {
-      border-color: var(--accent);
-      color: var(--accent-bright);
-    }
-
-    /* Footer */
     .site-footer {
-      max-width: 980px;
-      margin: 18px auto 0;
-      padding: 20px 16px 0;
+      max-width: 1200px;
+      margin: 28px auto 0;
+      padding: 22px 20px 0;
       border-top: 1px solid var(--border);
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
       flex-wrap: wrap;
+      gap: 12px;
       font-family: var(--font-mono);
       font-size: 11px;
-      letter-spacing: 0.07em;
+      letter-spacing: 0.08em;
       color: var(--text-muted);
     }
 
@@ -962,7 +794,7 @@
     .modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(5, 5, 8, 0.84);
+      background: rgba(5, 5, 8, 0.85);
       backdrop-filter: blur(8px);
       -webkit-backdrop-filter: blur(8px);
       display: flex;
@@ -1052,7 +884,7 @@
       bottom: max(24px, env(safe-area-inset-bottom));
       transform: translate(-50%, 16px);
       background: #FAFAFC;
-      color: #09090B;
+      color: #08080B;
       font-family: var(--font-mono);
       font-size: 12px;
       font-weight: 600;
@@ -1074,79 +906,142 @@
       display: none !important;
     }
 
-    /* Responsive Desktop / Tablet Enhancements */
-    @media (min-width: 700px) {
-      .nav-links {
+    /* =========================================================================
+     * DESKTOP SPLIT-SCREEN LAYOUT (Directly honoring Davis Ryan's Portfolio!)
+     * ========================================================================= */
+    @media (min-width: 860px) {
+      .nav-links,
+      .nav-social-desktop {
         display: flex;
       }
 
-      .page {
-        padding: 28px 24px 0;
+      .mobile-arch {
+        display: none;
       }
 
-      .hero-banner {
-        height: 175px;
+      .hero {
+        padding: 54px 0 64px;
       }
 
-      .portrait-wrap {
-        margin-top: -84px;
+      .hero-grid {
+        grid-template-columns: minmax(340px, 0.92fr) minmax(440px, 1.15fr);
+        gap: 56px;
+        align-items: center;
       }
 
-      .portrait-ring {
-        width: 156px;
-        height: 156px;
+      .hero-portrait-col {
+        margin-top: 0;
+        justify-content: flex-start;
       }
 
-      .hero-body {
-        padding: 0 36px 34px;
+      /* Large rounded-rectangle portrait card on desktop (Davis Ryan style!) */
+      .portrait-frame {
+        width: 100%;
+        max-width: 440px;
+        height: 500px;
+        border-radius: 36px;
+        padding: 3px;
+        background: linear-gradient(145deg, var(--accent) 0%, #262634 45%, rgba(255, 85, 0, 0.55) 100%);
+        box-shadow:
+          0 32px 80px rgba(0, 0, 0, 0.65),
+          0 0 48px rgba(255, 85, 0, 0.14);
+      }
+
+      .portrait-frame-inner {
+        border-radius: 33px;
+        border: 3px solid var(--bg);
+      }
+
+      .portrait-badge {
+        right: 18px;
+        bottom: 18px;
+        width: 48px;
+        height: 48px;
+        font-size: 16px;
+      }
+
+      .hero-copy-col {
+        padding: 34px 28px 28px;
+      }
+
+      .cad-float {
+        display: block;
       }
 
       .specs-grid {
         grid-template-columns: repeat(4, 1fr);
       }
 
-      .focus-grid,
       .projects-grid {
         grid-template-columns: repeat(3, 1fr);
       }
 
-      .contact-grid {
-        grid-template-columns: repeat(2, 1fr);
+      .two-col {
+        grid-template-columns: 1.1fr 0.9fr;
       }
-    }
 
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        animation: none !important;
-        transition: none !important;
-        scroll-behavior: auto !important;
+      .contact-band {
+        flex-direction: row;
+        align-items: center;
+        padding: 34px 36px;
+      }
+
+      .contact-band-actions {
+        width: auto;
+        justify-content: flex-end;
+      }
+
+      .contact-band-actions .btn-notched {
+        flex: 0 0 auto;
       }
     }
   </style>
 </head>
 <body>
-  <!-- Sticky Top Bar -->
-  <nav class="navbar" aria-label="Primary Navigation">
+  <!-- Top Editorial Navbar -->
+  <header class="navbar">
     <div class="navbar-inner">
-      <a class="brand" href="#top" aria-label="Khushrav Medhora Home">
-        <div class="brand-mark" aria-hidden="true">K<em>M</em></div>
-        <div class="brand-text">
-          <span class="brand-name">Khushrav Medhora</span>
-          <span class="brand-sub">Aerospace // UK</span>
-        </div>
-      </a>
-
-      <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#focus">Focus</a>
-        <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
+      <div class="nav-left">
+        <a class="brand-mark" href="#top" aria-label="Khushrav Medhora Home">K<em>M</em></a>
+        <nav class="nav-links" aria-label="Main Navigation">
+          <a href="#top" class="active">Home</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+        </nav>
       </div>
 
-      <div class="nav-actions">
+      <a class="nav-center" href="#top">Khushrav Medhora<span>.</span></a>
+
+      <div class="nav-right">
+        <a
+          class="icon-btn nav-social-desktop"
+          href="https://www.linkedin.com/in/khushrav-medhora-563988240/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn"
+          title="LinkedIn"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+          </svg>
+        </a>
+        <a
+          class="icon-btn nav-social-desktop"
+          href="https://www.instagram.com/khushrav_/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram"
+          title="Instagram"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+          </svg>
+        </a>
         <button class="icon-btn" id="qrBtn" type="button" aria-label="Show QR Code" title="Show QR Code">
-          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <rect x="3" y="3" width="7" height="7" rx="1"/>
             <rect x="14" y="3" width="7" height="7" rx="1"/>
             <rect x="3" y="14" width="7" height="7" rx="1"/>
@@ -1154,7 +1049,7 @@
           </svg>
         </button>
         <button class="icon-btn" id="shareBtn" type="button" aria-label="Share Card" title="Share Card">
-          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="18" cy="5" r="3"/>
             <circle cx="6" cy="12" r="3"/>
             <circle cx="18" cy="19" r="3"/>
@@ -1164,305 +1059,255 @@
         </button>
       </div>
     </div>
-  </nav>
+  </header>
 
-  <main class="page" id="top">
+  <main class="container" id="top">
+    <!-- Mobile Curved Arch Header (Visme-inspired cover on phones) -->
+    <div class="mobile-arch" aria-hidden="true">
+      <svg style="position:absolute;inset:0;width:100%;height:100%;" viewBox="0 0 420 132" preserveAspectRatio="xMidYMid slice" fill="none">
+        <path d="M -10 38 C 90 12, 190 70, 310 46 C 365 34, 400 26, 430 32" stroke="rgba(255,85,0,0.34)" stroke-width="1.3"/>
+        <path d="M -10 64 C 110 40, 210 92, 330 68 C 385 56, 405 50, 430 56" stroke="rgba(255,255,255,0.10)" stroke-width="1" stroke-dasharray="4 6"/>
+      </svg>
+      <svg class="arch-cut" viewBox="0 0 420 44" preserveAspectRatio="none">
+        <path d="M 0 0 Q 210 52 420 0 L 420 44 L 0 44 Z" fill="#08080B"/>
+        <path d="M 0 0 Q 210 52 420 0" fill="none" stroke="rgba(255,85,0,0.42)" stroke-width="1.5"/>
+      </svg>
+    </div>
+
     <!-- =====================================================================
-         HERO DIGITAL BUSINESS CARD COVER
+         SPLIT-SCREEN AEROSPACE HERO
          ===================================================================== -->
-    <section class="hero-card" aria-label="Digital Business Card for Khushrav Medhora">
-      <div class="hero-banner" aria-hidden="true">
-        <!-- Subtle aerospace telemetry & airfoil curve background -->
-        <svg class="hero-banner-svg" viewBox="0 0 680 180" preserveAspectRatio="xMidYMid slice" fill="none">
-          <defs>
-            <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
-              <path d="M 34 0 L 0 0 0 34" stroke="rgba(255,255,255,0.045)" stroke-width="1"/>
-            </pattern>
-          </defs>
-          <rect width="680" height="180" fill="url(#grid)"/>
-          <!-- Streamline curves -->
-          <path d="M -20 42 C 140 16, 290 78, 460 54 C 555 40, 625 26, 700 34" stroke="rgba(255,85,0,0.28)" stroke-width="1.4"/>
-          <path d="M -20 68 C 160 44, 305 104, 480 80 C 575 66, 635 52, 700 60" stroke="rgba(255,255,255,0.09)" stroke-width="1" stroke-dasharray="4 6"/>
-          <path d="M -20 96 C 180 78, 330 124, 510 104 C 595 94, 650 84, 700 90" stroke="rgba(255,85,0,0.14)" stroke-width="1"/>
-          <!-- Precision tick marks -->
-          <circle cx="92" cy="46" r="3" fill="#FF5500" fill-opacity="0.7"/>
-          <circle cx="586" cy="40" r="3" fill="#FF5500" fill-opacity="0.7"/>
-        </svg>
-
-        <!-- Signature Curved Arch Cutout -->
-        <svg class="hero-curve" viewBox="0 0 680 48" preserveAspectRatio="none">
-          <path d="M 0 0 Q 340 58 680 0 L 680 48 L 0 48 Z" fill="#131319"/>
-          <path d="M 0 0 Q 340 58 680 0" fill="none" stroke="rgba(255,85,0,0.35)" stroke-width="1.5"/>
-        </svg>
-      </div>
-
-      <!-- Centered Circular Portrait -->
-      <div class="portrait-wrap">
-        <div class="portrait-ring">
-          <div class="portrait-inner">
-            <img src="./assets/profile.jpg" alt="Portrait of Khushrav Medhora" width="156" height="156" />
+    <section class="hero" aria-label="Khushrav Medhora Aerospace Engineering Hero">
+      <div class="hero-grid">
+        <!-- Left Column: Bold Portrait -->
+        <div class="hero-portrait-col">
+          <div class="portrait-frame">
+            <div class="portrait-frame-inner">
+              <img src="./assets/profile.jpg" alt="Portrait of Khushrav Medhora" width="440" height="500" />
+            </div>
+            <div class="portrait-badge" aria-hidden="true">K<em>M</em></div>
           </div>
-          <div class="portrait-km" aria-hidden="true">K<em>M</em></div>
         </div>
-      </div>
 
-      <!-- Identity & Instant NFC Actions -->
-      <div class="hero-body">
-        <div class="hero-watermark" aria-hidden="true">PORTFOLIO</div>
-        <div class="hero-content">
-          <h1 class="hero-name">Khushrav Medhora</h1>
-          <div class="hero-title">Aerospace Engineering Student</div>
-          <p class="hero-sub">
-            UWE Bristol &middot; Greater Bristol Area, UK<br />
-            Future focused &middot; Exploring Greener Aviation
-          </p>
-          <div class="hero-divider" aria-hidden="true"></div>
+        <!-- Right Column: Headline, Bio, Floating CAD Wireframes & Notched Buttons -->
+        <div class="hero-copy-col">
+          <div class="hero-watermark" aria-hidden="true">PORTFOLIO</div>
 
-          <div class="status-pill">
-            <span class="status-dot" aria-hidden="true"></span>
-            <span>Open to Graduate Roles &middot; UK</span>
-          </div>
+          <!-- Floating CAD Illustration 1: Rotorcraft / Sustainable VTOL Wireframe (Top Right) -->
+          <svg class="cad-float cad-float--top-right" viewBox="0 0 200 130" fill="none" aria-hidden="true">
+            <g stroke="rgba(250,250,252,0.42)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+              <!-- Upper coaxial rotor blades -->
+              <ellipse cx="104" cy="30" rx="68" ry="11" stroke="#FF5500" stroke-opacity="0.72" stroke-dasharray="5 3"/>
+              <line x1="38" y1="24" x2="170" y2="36" stroke="#FAFAFC" stroke-opacity="0.65"/>
+              <line x1="66" y1="42" x2="142" y2="18" stroke="#FAFAFC" stroke-opacity="0.5"/>
+              <!-- Mast & avionics fuselage -->
+              <line x1="104" y1="20" x2="104" y2="62" stroke="#FF5500"/>
+              <polygon points="84,62 124,62 132,82 76,82" fill="rgba(255,85,0,0.08)" stroke="#FAFAFC" stroke-opacity="0.7"/>
+              <rect x="92" y="67" width="24" height="10" rx="1" stroke="#FF5500" stroke-opacity="0.8"/>
+              <!-- Landing skids / struts -->
+              <line x1="82" y1="82" x2="48" y2="106"/>
+              <line x1="126" y1="82" x2="158" y2="108"/>
+              <line x1="94" y1="82" x2="84" y2="112"/>
+              <line x1="114" y1="82" x2="128" y2="114"/>
+              <circle cx="48" cy="106" r="2.5" fill="#FF5500"/>
+              <circle cx="158" cy="108" r="2.5" fill="#FF5500"/>
+            </g>
+          </svg>
 
-          <div class="cta-stack">
-            <a class="cta-primary" href="./khushrav-medhora.vcf">
-              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
-                <circle cx="9" cy="7" r="4"/>
-                <line x1="19" y1="8" x2="19" y2="14"/>
-                <line x1="22" y1="11" x2="16" y2="11"/>
-              </svg>
-              Save Contact
-            </a>
+          <!-- Floating CAD Illustration 2: Wing-Box / Structural Test Rig Frame (Bottom Left) -->
+          <svg class="cad-float cad-float--bottom-left" viewBox="0 0 210 155" fill="none" aria-hidden="true">
+            <g stroke="rgba(250,250,252,0.38)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+              <!-- Isometric structural rig -->
+              <polygon points="28,118 96,142 184,112 116,90" fill="rgba(255,255,255,0.02)"/>
+              <polygon points="28,74 96,98 184,68 116,46"/>
+              <line x1="28" y1="74" x2="28" y2="118"/>
+              <line x1="96" y1="98" x2="96" y2="142"/>
+              <line x1="184" y1="68" x2="184" y2="112"/>
+              <line x1="116" y1="46" x2="116" y2="90"/>
+              <!-- Cross-bracing in orange -->
+              <line x1="28" y1="74" x2="96" y2="142" stroke="#FF5500" stroke-opacity="0.7"/>
+              <line x1="96" y1="98" x2="184" y2="112" stroke="#FF5500" stroke-opacity="0.65"/>
+              <!-- Vertical test column -->
+              <rect x="44" y="18" width="16" height="68" stroke="#FAFAFC" stroke-opacity="0.55"/>
+              <path d="M 52 18 L 52 86" stroke="#FF5500" stroke-dasharray="3 3"/>
+              <circle cx="96" cy="98" r="2.8" fill="#FF5500"/>
+            </g>
+          </svg>
 
-            <div class="quick-grid">
-              <a class="quick-btn" href="tel:+447513856256">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <!-- Floating CAD Illustration 3: Propulsion Nozzle / Turbofan Assembly (Bottom Right) -->
+          <svg class="cad-float cad-float--bottom-right" viewBox="0 0 185 165" fill="none" aria-hidden="true">
+            <g transform="rotate(24 92 82)" stroke="rgba(250,250,252,0.44)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+              <!-- Feed lines & manifold -->
+              <rect x="78" y="16" width="28" height="22" rx="3" stroke="#FAFAFC" stroke-opacity="0.65"/>
+              <path d="M 62 28 L 78 28 M 106 28 L 124 28" stroke="#FF5500" stroke-opacity="0.8"/>
+              <!-- Combustion chamber -->
+              <path d="M 74 38 L 110 38 L 106 76 L 78 76 Z" fill="rgba(255,85,0,0.08)" stroke="#FAFAFC" stroke-opacity="0.72"/>
+              <!-- Throat & converging-diverging bell nozzle -->
+              <path d="M 78 76 C 82 88, 72 114, 52 146 L 132 146 C 112 114, 102 88, 106 76" stroke="#FAFAFC" stroke-opacity="0.8"/>
+              <!-- Cooling ribs -->
+              <line x1="74" y1="96" x2="110" y2="96" stroke="#FF5500" stroke-opacity="0.65"/>
+              <line x1="66" y1="116" x2="118" y2="116" stroke="#FF5500" stroke-opacity="0.55"/>
+              <line x1="58" y1="134" x2="126" y2="134" stroke="#FF5500" stroke-opacity="0.45"/>
+              <!-- Centerline thrust axis -->
+              <line x1="92" y1="8" x2="92" y2="158" stroke="#FF5500" stroke-opacity="0.5" stroke-dasharray="5 4"/>
+            </g>
+          </svg>
+
+          <div class="hero-copy-inner">
+            <div class="hero-role-tag">UWE Bristol &middot; Aerospace Engineering</div>
+            <h1 class="hero-headline">
+              I'm Khushrav Medhora,<br />
+              an <span>Aerospace</span> Engineer.
+            </h1>
+            <div class="hero-divider" aria-hidden="true"></div>
+
+            <p class="hero-bio">
+              I am a final-year Aerospace Engineering student at the University of the West of England (UWE Bristol), working towards greener, more sustainable aviation through forward-thinking engineering.
+            </p>
+            <p class="hero-bio-secondary">
+              Tap below to save my NFC contact card, connect on LinkedIn, or scroll down to explore my aerospace focus &amp; projects.
+            </p>
+
+            <!-- Stacked Notched Pill CTA Buttons -->
+            <div class="notched-stack">
+              <a class="btn-notched btn-notched--primary" href="./khushrav-medhora.vcf">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <line x1="19" y1="8" x2="19" y2="14"/>
+                  <line x1="22" y1="11" x2="16" y2="11"/>
+                </svg>
+                Save Contact
+              </a>
+              <a
+                class="btn-notched btn-notched--dark"
+                href="https://www.linkedin.com/in/khushrav-medhora-563988240/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LinkedIn
+              </a>
+              <a class="btn-notched btn-notched--dark" href="#projects">
+                Projects
+              </a>
+            </div>
+
+            <!-- Direct Contact Strip -->
+            <div class="hero-contact-strip">
+              <a class="contact-chip" href="tel:+447513856256">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
                 </svg>
-                Call
+                07513 856256
               </a>
-              <a class="quick-btn" href="sms:+447513856256">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
-                </svg>
-                Text
-              </a>
-              <button class="quick-btn" id="heroCopyBtn" type="button">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <button class="contact-chip" id="copyPhoneBtn" type="button">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
                   <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
                 </svg>
                 Copy #
               </button>
-            </div>
-
-            <div class="social-row">
               <a
-                class="social-pill"
-                href="https://www.linkedin.com/in/khushrav-medhora-563988240/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
-                </svg>
-                LinkedIn
-              </a>
-              <a
-                class="social-pill"
+                class="contact-chip"
                 href="https://www.instagram.com/khushrav_/"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
                   <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
                   <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
                 </svg>
-                Instagram
+                @khushrav_
               </a>
             </div>
           </div>
-
-          <a class="scroll-cue" href="#about">
-            <span>Explore Portfolio</span>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <polyline points="6 9 12 15 18 9"/>
-            </svg>
-          </a>
         </div>
       </div>
     </section>
 
     <!-- =====================================================================
-         01 // ABOUT & ENGINEERING SPECS
+         QUICK TELEMETRY SPECS
          ===================================================================== -->
-    <section class="section" id="about">
-      <div class="section-head">
-        <span class="section-num">01 // About</span>
-        <span class="section-line" aria-hidden="true"></span>
-      </div>
-      <div class="panel">
-        <h2 class="about-headline">
-          Future-focused aerospace engineering, driven by <span>greener aviation</span>.
-        </h2>
-        <p class="about-copy" id="aboutCopy">
-          I'm a final-year Aerospace Engineering student at the University of the West of England (UWE Bristol) with a growing focus on greener, more sustainable aviation—exploring how thoughtful engineering design, cleaner propulsion, and aerodynamic efficiency can shape the next generation of flight.
-        </p>
-
-        <div class="specs-grid">
-          <div class="spec-tile">
-            <div class="spec-key">Discipline</div>
-            <div class="spec-val">Aerospace Engineering</div>
-          </div>
-          <div class="spec-tile">
-            <div class="spec-key">University</div>
-            <div class="spec-val">UWE Bristol (Final Year)</div>
-          </div>
-          <div class="spec-tile">
-            <div class="spec-key">Location</div>
-            <div class="spec-val">Bristol &amp; Poole, UK</div>
-          </div>
-          <div class="spec-tile">
-            <div class="spec-key">Availability</div>
-            <div class="spec-val">On-site &middot; Hybrid &middot; Remote</div>
-          </div>
+    <section class="section" style="padding-top: 8px;">
+      <div class="specs-grid">
+        <div class="spec-tile">
+          <div class="spec-key">Discipline</div>
+          <div class="spec-val">Aerospace Engineering</div>
+        </div>
+        <div class="spec-tile">
+          <div class="spec-key">Institution</div>
+          <div class="spec-val">UWE Bristol (Final Year)</div>
+        </div>
+        <div class="spec-tile">
+          <div class="spec-key">Core Interest</div>
+          <div class="spec-val">Greener Aviation</div>
+        </div>
+        <div class="spec-tile">
+          <div class="spec-key">Availability</div>
+          <div class="spec-val">Bristol &amp; Poole · UK</div>
         </div>
       </div>
     </section>
 
     <!-- =====================================================================
-         02 // ENGINEERING FOCUS AREAS
-         ===================================================================== -->
-    <section class="section" id="focus">
-      <div class="section-head">
-        <span class="section-num">02 // Engineering Focus</span>
-        <span class="section-line" aria-hidden="true"></span>
-      </div>
-      <div class="focus-grid">
-        <article class="focus-card">
-          <div class="focus-icon" aria-hidden="true">
-            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 2a10 10 0 1 0 10 10"/>
-              <path d="M12 12 21 3"/>
-              <path d="M16 3h5v5"/>
-            </svg>
-          </div>
-          <h3>Greener Aviation</h3>
-          <p>Investigating sustainable flight pathways, propulsion efficiency, and lower-impact aerospace technologies for future fleets.</p>
-        </article>
-
-        <article class="focus-card">
-          <div class="focus-icon" aria-hidden="true">
-            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M2 15c6.667-6 13.333 0 20-6"/>
-              <path d="M2 19c6.667-6 13.333 0 20-6"/>
-              <path d="M2 11c6.667-6 13.333 0 20-6"/>
-            </svg>
-          </div>
-          <h3>Aerodynamics &amp; Flight</h3>
-          <p>Applying fluid dynamics, airfoil analysis, and performance modelling to balance lift, drag reduction, and flight stability.</p>
-        </article>
-
-        <article class="focus-card">
-          <div class="focus-icon" aria-hidden="true">
-            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <polygon points="12 2 2 7 12 12 22 7 12 2"/>
-              <polyline points="2 17 12 22 22 17"/>
-              <polyline points="2 12 12 17 22 12"/>
-            </svg>
-          </div>
-          <h3>CAD &amp; Structures</h3>
-          <p>Developing precision engineering models, lightweight structural concepts, and well-documented technical solutions.</p>
-        </article>
-      </div>
-    </section>
-
-    <!-- =====================================================================
-         03 // ENGINEERING PROJECTS SHOWCASE (Easily editable via PROJECTS array)
+         01 // SELECTED PROJECTS
          ===================================================================== -->
     <section class="section" id="projects">
       <div class="section-head">
-        <span class="section-num">03 // Selected Projects</span>
-        <span class="section-line" aria-hidden="true"></span>
+        <span class="section-label">01 // Engineering Projects</span>
+        <span class="section-rule" aria-hidden="true"></span>
       </div>
       <div class="projects-grid" id="projectsGrid"></div>
     </section>
 
     <!-- =====================================================================
-         04 // EDUCATION
+         02 // EDUCATION & MISSION
          ===================================================================== -->
     <section class="section" id="education">
       <div class="section-head">
-        <span class="section-num">04 // Education</span>
-        <span class="section-line" aria-hidden="true"></span>
+        <span class="section-label">02 // Education &amp; Focus</span>
+        <span class="section-rule" aria-hidden="true"></span>
       </div>
-      <div class="edu-card">
-        <div class="edu-top">
-          <div class="edu-school">University of the West of England (UWE Bristol)</div>
-          <span class="edu-pill">Final Year</span>
-        </div>
-        <div class="edu-degree">BEng / MEng Aerospace Engineering</div>
-        <div class="edu-meta">Greater Bristol Area, United Kingdom &middot; Focus: Sustainable &amp; Greener Aviation</div>
+      <div class="two-col">
+        <article class="info-card info-card--accent">
+          <div class="info-kicker">Education · Final Year</div>
+          <h3 class="info-title">University of the West of England (UWE Bristol)</h3>
+          <div class="info-sub">Aerospace Engineering</div>
+          <p class="info-meta">
+            Greater Bristol Area, United Kingdom<br />
+            Exploring greener aviation, aerodynamic efficiency, propulsion concepts, and lightweight structural design.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <div class="info-kicker">Opportunities · Open to Work</div>
+          <h3 class="info-title">Graduate Aerospace Roles</h3>
+          <div class="info-sub">On-site &middot; Hybrid &middot; Remote</div>
+          <p class="info-meta">
+            Based across Greater Bristol &amp; Poole, UK.<br />
+            Interested in sustainable aviation R&amp;D, aerodynamics, mechanical/CAD design, and flight systems engineering.
+          </p>
+        </article>
       </div>
     </section>
 
     <!-- =====================================================================
-         05 // DIRECT CONTACT
+         03 // DIRECT CONTACT BAND
          ===================================================================== -->
     <section class="section" id="contact">
-      <div class="section-head">
-        <span class="section-num">05 // Direct Contact</span>
-        <span class="section-line" aria-hidden="true"></span>
-      </div>
-      <div class="contact-grid">
-        <div class="contact-row">
-          <div class="contact-info">
-            <div class="contact-icon" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
-                <line x1="12" y1="18" x2="12.01" y2="18"/>
-              </svg>
-            </div>
-            <div>
-              <div class="contact-label">Mobile (UK)</div>
-              <a class="contact-value" href="tel:+447513856256">07513 856256</a>
-            </div>
-          </div>
-          <button class="copy-chip" id="copyPhoneBtn" type="button">Copy</button>
+      <div class="contact-band">
+        <div>
+          <h2>Let's connect.</h2>
+          <p>
+            Save my contact card straight to your phone (includes my headshot &amp; links) or reach out via phone, LinkedIn, or Instagram.
+          </p>
+          <p id="emailLine" class="hidden" style="margin-top:8px;font-family:var(--font-mono);font-size:13px;color:var(--accent-bright);"></p>
         </div>
-
-        <div class="contact-row">
-          <div class="contact-info">
-            <div class="contact-icon" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
-                <circle cx="12" cy="10" r="3"/>
-              </svg>
-            </div>
-            <div>
-              <div class="contact-label">Base &amp; Availability</div>
-              <div class="contact-value">Bristol / Poole &middot; UK</div>
-            </div>
-          </div>
-          <a class="copy-chip" href="./khushrav-medhora.vcf" style="display:inline-flex;align-items:center;text-decoration:none;">vCard</a>
-        </div>
-
-        <!-- Optional Email Row (auto-appears when PROFILE.email is set in JS below) -->
-        <div class="contact-row hidden" id="emailRow">
-          <div class="contact-info">
-            <div class="contact-icon" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                <polyline points="22,6 12,13 2,6"/>
-              </svg>
-            </div>
-            <div>
-              <div class="contact-label">Email</div>
-              <a class="contact-value" id="emailDisplay" href="#"></a>
-            </div>
-          </div>
-          <button class="copy-chip" id="copyEmailBtn" type="button">Copy</button>
+        <div class="contact-band-actions">
+          <a class="btn-notched btn-notched--primary" href="./khushrav-medhora.vcf">Save vCard</a>
+          <a class="btn-notched btn-notched--dark" href="tel:+447513856256">Call Mobile</a>
+          <a class="btn-notched btn-notched--dark" href="sms:+447513856256">Send Text</a>
         </div>
       </div>
     </section>
@@ -1470,14 +1315,14 @@
 
   <footer class="site-footer">
     <span><strong>KM</strong> &middot; KHUSHRAV MEDHORA</span>
-    <span>AEROSPACE ENGINEERING &middot; NFC CARD</span>
+    <span>AEROSPACE ENGINEERING &middot; UWE BRISTOL</span>
   </footer>
 
   <!-- QR Code Modal -->
   <div class="modal-backdrop" id="qrModal" role="dialog" aria-modal="true" aria-labelledby="qrModalTitle">
     <div class="modal">
       <h2 id="qrModalTitle">Scan to Connect</h2>
-      <p>Open Khushrav's digital card &amp; portfolio on any phone</p>
+      <p>Open Khushrav's NFC card &amp; portfolio on any phone</p>
       <div class="qr-box" id="qrContainer"></div>
       <button class="modal-close" id="qrCloseBtn" type="button">Close</button>
     </div>
@@ -1492,41 +1337,41 @@
   <script>
     /* =========================================================================
      * EASY PROFILE & PROJECTS CONFIG
-     * Update email, aboutText, or add real UWE project photos/links anytime!
+     * Swap in your real UWE project titles, CAD photos, and report URLs anytime!
      * ========================================================================= */
     const PROFILE = {
       name: "Khushrav Medhora",
       role: "Aerospace Engineering Student",
       phoneRaw: "07513856256",
-      email: "" // Optional: add your email here to reveal the Email row
+      email: "" // Optional: add your email here to show it in the Contact band
     };
 
     const PROJECTS = [
       {
-        badge: "Final Year",
+        badge: "Final Year Focus",
         title: "Greener Aviation Research",
         description:
-          "Final-year aerospace engineering work exploring sustainable aviation pathways, energy efficiency, and lower-emission flight concepts.",
-        tags: ["Sustainable Aviation", "Propulsion", "Research"],
+          "Final-year aerospace engineering research investigating sustainable aviation pathways, propulsion efficiency, and lower-emission flight concepts.",
+        tags: ["Greener Aviation", "Propulsion", "Sustainability"],
         schematic: "propulsion",
-        image: "", // Drop a photo path like "./assets/project-1.jpg"
-        url: ""    // Optional link to report, PDF, or GitHub repo
+        image: "",
+        url: ""
       },
       {
         badge: "Aerodynamics",
-        title: "Airfoil & Flow Analysis",
+        title: "Airfoil & Flow Optimization",
         description:
-          "Aerodynamic performance study focused on lift-to-drag optimization, boundary layer behavior, and simulation validation.",
+          "Aerodynamic performance study analyzing lift-to-drag ratios, pressure distribution, and boundary-layer behavior.",
         tags: ["CFD", "Aerodynamics", "MATLAB"],
         schematic: "airfoil",
         image: "",
         url: ""
       },
       {
-        badge: "Design & CAD",
-        title: "Lightweight Airframe Design",
+        badge: "CAD & Structures",
+        title: "Lightweight Airframe Concept",
         description:
-          "CAD modelling and structural concept development balancing mass reduction, manufacturability, and load-path integrity.",
+          "Precision CAD modelling and structural design focused on mass reduction, load-path integrity, and manufacturability.",
         tags: ["CAD", "Structures", "FEA"],
         schematic: "airframe",
         image: "",
@@ -1534,97 +1379,86 @@
       }
     ];
 
-    // Custom high-contrast aerospace engineering SVG schematics (zero external assets)
     const SCHEMATICS = {
       propulsion: `
-        <svg viewBox="0 0 360 170" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <g stroke="rgba(255,255,255,0.06)" stroke-width="1">
-            <line x1="0" y1="42" x2="360" y2="42"/><line x1="0" y1="85" x2="360" y2="85"/><line x1="0" y1="128" x2="360" y2="128"/>
-            <line x1="90" y1="0" x2="90" y2="170"/><line x1="180" y1="0" x2="180" y2="170"/><line x1="270" y1="0" x2="270" y2="170"/>
+        <svg viewBox="0 0 360 185" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <g stroke="rgba(255,255,255,0.055)" stroke-width="1">
+            <line x1="0" y1="46" x2="360" y2="46"/><line x1="0" y1="92" x2="360" y2="92"/><line x1="0" y1="138" x2="360" y2="138"/>
+            <line x1="90" y1="0" x2="90" y2="185"/><line x1="180" y1="0" x2="180" y2="185"/><line x1="270" y1="0" x2="270" y2="185"/>
           </g>
-          <!-- Nacelle / duct outline -->
-          <path d="M 80 54 C 135 42, 215 44, 276 62 L 266 72 C 212 58, 138 56, 86 66 Z" stroke="#FAFAFC" stroke-opacity="0.7" stroke-width="1.5" fill="rgba(255,255,255,0.04)"/>
-          <path d="M 80 116 C 135 128, 215 126, 276 108 L 266 98 C 212 112, 138 114, 86 104 Z" stroke="#FAFAFC" stroke-opacity="0.7" stroke-width="1.5" fill="rgba(255,255,255,0.04)"/>
-          <!-- Core rotor -->
-          <ellipse cx="122" cy="85" rx="10" ry="26" stroke="#FF5500" stroke-width="1.8"/>
-          <path d="M 122 66 L 246 76 L 262 85 L 246 94 L 122 104 Z" stroke="#FF5500" stroke-opacity="0.85" stroke-width="1.4" fill="rgba(255,85,0,0.12)"/>
-          <!-- Exhaust / intake streamlines -->
-          <path d="M 24 85 L 336 85" stroke="#FF5500" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="6 5"/>
-          <path d="M 282 74 C 304 72, 322 70, 342 66" stroke="#FF5500" stroke-width="1.4" stroke-opacity="0.8"/>
-          <path d="M 282 96 C 304 98, 322 100, 342 104" stroke="#FF5500" stroke-width="1.4" stroke-opacity="0.8"/>
+          <path d="M 78 58 C 134 46, 214 48, 276 66 L 266 76 C 212 62, 138 60, 84 70 Z" stroke="#FAFAFC" stroke-opacity="0.72" stroke-width="1.5" fill="rgba(255,255,255,0.04)"/>
+          <path d="M 78 126 C 134 138, 214 136, 276 118 L 266 108 C 212 122, 138 124, 84 114 Z" stroke="#FAFAFC" stroke-opacity="0.72" stroke-width="1.5" fill="rgba(255,255,255,0.04)"/>
+          <ellipse cx="120" cy="92" rx="10" ry="28" stroke="#FF5500" stroke-width="1.8"/>
+          <path d="M 120 72 L 246 82 L 262 92 L 246 102 L 120 112 Z" stroke="#FF5500" stroke-opacity="0.88" stroke-width="1.4" fill="rgba(255,85,0,0.12)"/>
+          <path d="M 22 92 L 338 92" stroke="#FF5500" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="6 5"/>
+          <path d="M 282 80 C 306 78, 324 76, 344 72" stroke="#FF5500" stroke-width="1.4" stroke-opacity="0.8"/>
+          <path d="M 282 104 C 306 106, 324 108, 344 112" stroke="#FF5500" stroke-width="1.4" stroke-opacity="0.8"/>
         </svg>`,
       airfoil: `
-        <svg viewBox="0 0 360 170" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <g stroke="rgba(255,255,255,0.06)" stroke-width="1">
-            <line x1="0" y1="42" x2="360" y2="42"/><line x1="0" y1="85" x2="360" y2="85"/><line x1="0" y1="128" x2="360" y2="128"/>
-            <line x1="90" y1="0" x2="90" y2="170"/><line x1="180" y1="0" x2="180" y2="170"/><line x1="270" y1="0" x2="270" y2="170"/>
+        <svg viewBox="0 0 360 185" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <g stroke="rgba(255,255,255,0.055)" stroke-width="1">
+            <line x1="0" y1="46" x2="360" y2="46"/><line x1="0" y1="92" x2="360" y2="92"/><line x1="0" y1="138" x2="360" y2="138"/>
+            <line x1="90" y1="0" x2="90" y2="185"/><line x1="180" y1="0" x2="180" y2="185"/><line x1="270" y1="0" x2="270" y2="185"/>
           </g>
-          <!-- Streamlines over airfoil -->
-          <path d="M 18 52 C 95 50, 140 24, 212 46 C 266 62, 305 68, 344 68" stroke="#FF5500" stroke-opacity="0.7" stroke-width="1.4"/>
-          <path d="M 18 70 C 90 68, 136 44, 210 62 C 268 76, 308 80, 344 80" stroke="rgba(255,255,255,0.28)" stroke-width="1.1"/>
-          <path d="M 18 118 C 110 118, 185 112, 344 106" stroke="rgba(255,255,255,0.22)" stroke-width="1.1"/>
-          <!-- Airfoil NACA profile -->
-          <path d="M 88 94 C 92 70, 148 56, 280 94 C 192 104, 98 112, 88 94 Z" stroke="#FAFAFC" stroke-width="1.8" fill="rgba(255,85,0,0.16)"/>
-          <!-- Chord line & lift vector -->
-          <line x1="88" y1="94" x2="280" y2="94" stroke="#FF5500" stroke-width="1.2" stroke-dasharray="4 4"/>
-          <line x1="150" y1="86" x2="150" y2="34" stroke="#FF5500" stroke-width="1.8"/>
-          <polyline points="144 41 150 33 156 41" stroke="#FF5500" stroke-width="1.8"/>
+          <path d="M 18 58 C 95 56, 140 28, 212 52 C 266 68, 305 74, 344 74" stroke="#FF5500" stroke-opacity="0.72" stroke-width="1.4"/>
+          <path d="M 18 76 C 90 74, 136 48, 210 68 C 268 82, 308 86, 344 86" stroke="rgba(255,255,255,0.28)" stroke-width="1.1"/>
+          <path d="M 18 128 C 110 128, 185 122, 344 116" stroke="rgba(255,255,255,0.22)" stroke-width="1.1"/>
+          <path d="M 88 102 C 92 78, 148 62, 280 102 C 192 112, 98 120, 88 102 Z" stroke="#FAFAFC" stroke-width="1.8" fill="rgba(255,85,0,0.16)"/>
+          <line x1="88" y1="102" x2="280" y2="102" stroke="#FF5500" stroke-width="1.2" stroke-dasharray="4 4"/>
+          <line x1="150" y1="94" x2="150" y2="38" stroke="#FF5500" stroke-width="1.8"/>
+          <polyline points="144 45 150 37 156 45" stroke="#FF5500" stroke-width="1.8"/>
         </svg>`,
       airframe: `
-        <svg viewBox="0 0 360 170" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <g stroke="rgba(255,255,255,0.06)" stroke-width="1">
-            <line x1="0" y1="42" x2="360" y2="42"/><line x1="0" y1="85" x2="360" y2="85"/><line x1="0" y1="128" x2="360" y2="128"/>
-            <line x1="90" y1="0" x2="90" y2="170"/><line x1="180" y1="0" x2="180" y2="170"/><line x1="270" y1="0" x2="270" y2="170"/>
+        <svg viewBox="0 0 360 185" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <g stroke="rgba(255,255,255,0.055)" stroke-width="1">
+            <line x1="0" y1="46" x2="360" y2="46"/><line x1="0" y1="92" x2="360" y2="92"/><line x1="0" y1="138" x2="360" y2="138"/>
+            <line x1="90" y1="0" x2="90" y2="185"/><line x1="180" y1="0" x2="180" y2="185"/><line x1="270" y1="0" x2="270" y2="185"/>
           </g>
-          <!-- Wing spar / truss wireframe -->
-          <polygon points="48,118 312,62 312,102 48,136" stroke="#FAFAFC" stroke-opacity="0.8" stroke-width="1.6" fill="rgba(255,255,255,0.03)"/>
-          <path d="M 48 118 L 114 128 L 114 104 L 180 119 L 180 90 L 246 110 L 246 76 L 312 102" stroke="#FF5500" stroke-width="1.5"/>
-          <line x1="114" y1="104" x2="180" y2="119" stroke="#FF5500" stroke-opacity="0.45" stroke-width="1"/>
-          <line x1="180" y1="90" x2="246" y2="110" stroke="#FF5500" stroke-opacity="0.45" stroke-width="1"/>
-          <!-- Dimension nodes -->
-          <circle cx="48" cy="118" r="3.5" fill="#FF5500"/>
-          <circle cx="180" cy="90" r="3.5" fill="#FF5500"/>
-          <circle cx="312" cy="62" r="3.5" fill="#FF5500"/>
+          <polygon points="48,128 312,68 312,110 48,146" stroke="#FAFAFC" stroke-opacity="0.82" stroke-width="1.6" fill="rgba(255,255,255,0.03)"/>
+          <path d="M 48 128 L 114 138 L 114 112 L 180 128 L 180 96 L 246 118 L 246 82 L 312 110" stroke="#FF5500" stroke-width="1.5"/>
+          <circle cx="48" cy="128" r="3.5" fill="#FF5500"/>
+          <circle cx="180" cy="96" r="3.5" fill="#FF5500"/>
+          <circle cx="312" cy="68" r="3.5" fill="#FF5500"/>
         </svg>`
     };
 
-    // Render Projects Grid
-    const projectsGrid = document.getElementById("projectsGrid");
-    projectsGrid.innerHTML = PROJECTS.map((p) => {
+    // Render Projects
+    document.getElementById("projectsGrid").innerHTML = PROJECTS.map((p) => {
       const hasLink = p.url && p.url.trim() !== "";
       const tag = hasLink ? "a" : "article";
-      const linkAttrs = hasLink ? `href="${p.url}" target="_blank" rel="noopener noreferrer"` : "";
-      const mediaHtml = p.image
+      const attrs = hasLink ? `href="${p.url}" target="_blank" rel="noopener noreferrer"` : "";
+      const media = p.image
         ? `<img src="${p.image}" alt="${p.title}" loading="lazy" />`
         : (SCHEMATICS[p.schematic] || SCHEMATICS.airfoil);
-      const arrowHtml = hasLink
-        ? `<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#FF7129" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>`
-        : "";
-      const tagsHtml = p.tags.map((t) => `<span class="tech-tag">${t}</span>`).join("");
+      const tags = p.tags.map((t) => `<span class="tech-tag">${t}</span>`).join("");
 
       return `
-        <${tag} class="project-card" ${linkAttrs}>
+        <${tag} class="project-card" ${attrs}>
           <div class="project-media">
-            ${mediaHtml}
+            ${media}
             <span class="project-badge">${p.badge}</span>
           </div>
           <div class="project-body">
-            <div class="project-title-row">
-              <h3 class="project-title">${p.title}</h3>
-              ${arrowHtml}
-            </div>
+            <h3 class="project-title">${p.title}</h3>
             <p class="project-desc">${p.description}</p>
-            <div class="project-tags">${tagsHtml}</div>
+            <div class="project-tags">${tags}</div>
           </div>
         </${tag}>
       `;
     }).join("");
 
-    // Toast helper
+    // Optional Email
+    if (PROFILE.email && PROFILE.email.trim() !== "") {
+      const el = document.getElementById("emailLine");
+      el.innerHTML = `<a href="mailto:${PROFILE.email}" style="color:inherit;text-decoration:none;">${PROFILE.email}</a>`;
+      el.classList.remove("hidden");
+    }
+
+    // Toast
     const toastEl = document.getElementById("toast");
     let toastTimer;
-    function showToast(message) {
-      toastEl.textContent = message;
+    function showToast(msg) {
+      toastEl.textContent = msg;
       toastEl.classList.add("show");
       clearTimeout(toastTimer);
       toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2200);
@@ -1647,31 +1481,14 @@
       }
     }
 
-    // Optional Email row
-    if (PROFILE.email && PROFILE.email.trim() !== "") {
-      const emailRow = document.getElementById("emailRow");
-      const emailDisplay = document.getElementById("emailDisplay");
-      emailDisplay.textContent = PROFILE.email;
-      emailDisplay.href = "mailto:" + PROFILE.email;
-      emailRow.classList.remove("hidden");
-      document.getElementById("copyEmailBtn").addEventListener("click", () => {
-        copyText(PROFILE.email, "Email");
-      });
-    }
-
-    // Copy phone buttons
     document.getElementById("copyPhoneBtn").addEventListener("click", () => {
       copyText(PROFILE.phoneRaw, "Phone number");
     });
-    document.getElementById("heroCopyBtn").addEventListener("click", () => {
-      copyText(PROFILE.phoneRaw, "Phone number");
-    });
 
-    // Share button
     document.getElementById("shareBtn").addEventListener("click", async () => {
       const shareData = {
         title: PROFILE.name,
-        text: `${PROFILE.name} — ${PROFILE.role} (UWE Bristol)`,
+        text: `${PROFILE.name} — Aerospace Engineering (UWE Bristol)`,
         url: window.location.href
       };
       if (navigator.share && window.location.protocol.startsWith("http")) {
@@ -1685,7 +1502,7 @@
       copyText(window.location.href, "Card link");
     });
 
-    // QR Code modal
+    // QR Modal
     const qrModal = document.getElementById("qrModal");
     const qrContainer = document.getElementById("qrContainer");
     let qrRendered = false;
@@ -1699,7 +1516,7 @@
           qrContainer.innerHTML = qr.createSvgTag({ scalable: true, margin: 0 });
           qrRendered = true;
         } else {
-          qrContainer.innerHTML = '<span style="color:#09090B;font-size:12px;font-family:monospace;padding:8px;">QR loads once hosted online</span>';
+          qrContainer.innerHTML = '<span style="color:#08080B;font-size:12px;font-family:monospace;padding:8px;">QR loads once hosted online</span>';
         }
       }
       qrModal.classList.add("open");
